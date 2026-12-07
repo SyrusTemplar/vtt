@@ -61,10 +61,10 @@
             /^#\/dm/i.test(h) ||
             /(?:^\?|&)dm(?:=|&|$)/i.test(q) ||
             /(?:^\?|&)role=dm(?:&|$)/i.test(q);
-          var target = isDm ? './docs/dm.html' : './docs/';
+          var target = isDm ? './docs/dm.html' : './docs/index.html';
           window.location.replace(target + q + h);
         }
-        if (/\.github\.io$/i.test(window.location.hostname)) {
+        if (/\.github\.io$/i.test(window.location.hostname) || window.location.protocol === 'file:') {
           openStaticDocs();
           return;
         }

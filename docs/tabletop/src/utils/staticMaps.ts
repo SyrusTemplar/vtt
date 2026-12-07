@@ -1,4 +1,5 @@
 import type { MapFileSummary } from '../types';
+import { DEFAULT_STONE_KEEP_TXT } from '../constants/defaultMapText';
 import { resolveStaticAssetUrl } from '../constants/presets';
 import { parseMapConfigText } from './mapConfigParser';
 
@@ -22,7 +23,7 @@ export async function listStaticPremadeMaps(): Promise<{
       }
     }
   } catch {
-    // Fallback to default stone_keep.txt
+    // Fallback to default stone_keep.txt (e.g. file:// protocol)
   }
 
   const summaries: MapFileSummary[] = [];
@@ -30,26 +31,33 @@ export async function listStaticPremadeMaps(): Promise<{
 
   await Promise.all(
     filenames.map(async (filename) => {
+      let rawText: string | null = null;
       try {
         const res = await fetch(resolveStaticAssetUrl(`maps/${filename}`), {
           cache: 'no-store',
         });
-        if (!res.ok) return;
-        const rawText = await res.text();
-        texts[filename] = rawText;
-        const parsed = parseMapConfigText(rawText);
-        summaries.push({
-          filename,
-          roomName: parsed.roomName,
-          gridCols: parsed.gridCols,
-          gridRows: parsed.gridRows,
-          squareDpi: parsed.squareDpi,
-          tokenCount: parsed.tokens.length,
-          battlemapUrl: parsed.battlemapUrl,
-        });
+        if (res.ok) {
+          rawText = await res.text();
+        }
       } catch {
-        // Ignore single missing file
+        // Fallback below for file:// protocol
       }
+      if (!rawText && filename === 'stone_keep.txt') {
+        rawText = DEFAULT_STONE_KEEP_TXT;
+      }
+      if (!rawText) return;
+
+      texts[filename] = rawText;
+      const parsed = parseMapConfigText(rawText);
+      summaries.push({
+        filename,
+        roomName: parsed.roomName,
+        gridCols: parsed.gridCols,
+        gridRows: parsed.gridRows,
+        squareDpi: parsed.squareDpi,
+        tokenCount: parsed.tokens.length,
+        battlemapUrl: parsed.battlemapUrl,
+      });
     })
   );
 
@@ -62,9 +70,16 @@ export async function fetchStaticPremadeMapText(filename: string): Promise<strin
   if (!clean || clean.includes('/') || clean.includes('\\') || clean.includes('..')) {
     return null;
   }
-  const res = await fetch(resolveStaticAssetUrl(`maps/${clean}`), { cache: 'no-store' });
-  if (!res.ok) return null;
-  return await res.text();
+  try {
+    const res = await fetch(resolveStaticAssetUrl(`maps/${clean}`), { cache: 'no-store' });
+    if (res.ok) return await res.text();
+  } catch {
+    // Fallback below when opened directly via file://
+  }
+  if (clean === 'stone_keep.txt') {
+    return DEFAULT_STONE_KEEP_TXT;
+  }
+  return null;
 }
 
 export async function fetchRemoteMapTextBrowser(rawUrl: string): Promise<string> {

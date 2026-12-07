@@ -15,11 +15,19 @@ function syncDir(srcDir: string, destDir: string): void {
 export default defineConfig(() => {
   return {
     base: './',
+    build: {
+      rolldownOptions: {
+        output: {
+          format: 'iife' as const,
+          codeSplitting: false,
+        },
+      },
+    },
     plugins: [
       react(),
       tailwindcss(),
-      // Builds dist/ and mirrors the pure static bundle into docs/ so GitHub Pages
-      // works whether deployed via GitHub Actions (dist/), branch /docs, or branch /(root).
+      // Builds dist/ as classic IIFE (compatible with file:// double-click AND GitHub Pages)
+      // and mirrors the pure static bundle into docs/.
       {
         name: 'github-pages-spa-entries',
         apply: 'build',
@@ -29,7 +37,14 @@ export default defineConfig(() => {
           const indexHtml = path.join(distDir, 'index.html');
           if (!fs.existsSync(indexHtml)) return;
 
-          const indexContent = fs.readFileSync(indexHtml, 'utf8');
+          // Rewrite ESM/crossorigin tags to classic defer script + stylesheet so file:// works without CORS errors
+          let indexContent = fs.readFileSync(indexHtml, 'utf8');
+          indexContent = indexContent
+            .replace(/<script\s+type="module"\s+crossorigin\s+src="([^"]+)"\s*><\/script>/gi, '<script defer src="$1"></script>')
+            .replace(/<script\s+type="module"\s+src="([^"]+)"\s*><\/script>/gi, '<script defer src="$1"></script>')
+            .replace(/<link\s+rel="stylesheet"\s+crossorigin\s+href="([^"]+)"\s*\/?>/gi, '<link rel="stylesheet" href="$1">');
+
+          fs.writeFileSync(indexHtml, indexContent, 'utf8');
           fs.writeFileSync(path.join(distDir, 'dm.html'), indexContent, 'utf8');
 
           // Redirect trailing /dm/ hits cleanly to dm.html before relative assets resolve
@@ -38,7 +53,7 @@ export default defineConfig(() => {
           const html404 = indexContent.replace('<head>', `<head>\n    ${dmSlashFix}`);
           fs.writeFileSync(path.join(distDir, '404.html'), html404, 'utf8');
 
-          // Mirror clean static build output into docs/ for zero-build GitHub Pages hosting
+          // Mirror clean static build output into docs/ for zero-build local & GitHub Pages hosting
           const docsDir = path.resolve(rootDir, 'docs');
           fs.rmSync(docsDir, {recursive: true, force: true});
           fs.mkdirSync(docsDir, {recursive: true});

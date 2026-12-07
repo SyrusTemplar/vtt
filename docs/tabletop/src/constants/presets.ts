@@ -61,7 +61,9 @@ export function resolveStaticAssetUrl(rawUrl: string): string {
     .replace(/^\/?src\/assets\/images\//, 'images/')
     .replace(/^\/+/, '');
 
-  if (typeof window === 'undefined') return cleanRel;
+  if (typeof window === 'undefined' || window.location.protocol === 'file:') {
+    return cleanRel;
+  }
   // Strip /dm, /dm.html, /index.html, or /404.html so assets resolve from app root on GitHub Pages
   const basePath = window.location.pathname
     .replace(/\/dm\.html$/i, '/')

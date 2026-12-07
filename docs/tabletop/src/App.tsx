@@ -37,9 +37,13 @@ export default function App() {
   const handleAuthenticated = (nextSession: ActiveRoomSession) => {
     setSession(nextSession);
     if (typeof window !== 'undefined') {
-      const url = new URL(window.location.href);
-      url.searchParams.set('room', nextSession.auth.roomId);
-      window.history.replaceState({}, '', url.toString());
+      try {
+        const url = new URL(window.location.href);
+        url.searchParams.set('room', nextSession.auth.roomId);
+        window.history.replaceState({}, '', url.toString());
+      } catch {
+        // Ignore SecurityError on strict file:// origins
+      }
     }
   };
 
@@ -49,9 +53,13 @@ export default function App() {
     setSession(null);
     setEntryPage(wasDm ? 'dm' : 'player');
     if (typeof window !== 'undefined') {
-      const url = new URL(window.location.href);
-      url.searchParams.delete('room');
-      window.history.replaceState({}, '', url.toString());
+      try {
+        const url = new URL(window.location.href);
+        url.searchParams.delete('room');
+        window.history.replaceState({}, '', url.toString());
+      } catch {
+        // Ignore SecurityError on strict file:// origins
+      }
     }
   };
 
