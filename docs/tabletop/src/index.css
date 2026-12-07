@@ -1,0 +1,96 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *, .theme-dark, .theme-dark *));
+
+@layer base {
+  :root,
+  html.theme-dark {
+    --font-display: 'Cinzel', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+    /* Palette adopted from syrustemplar.github.io/vtt/docs/css/styles.css (.theme-dark) */
+    --color-background-primary: #000000;
+    --color-background-nav: #222222;
+    --color-background-subnav: #333333;
+    --color-link: #22c55e;
+    --color-link-hover: #ffff00;
+    --color-accent: #ffa500;
+    --color-accent-hover: #ffb733;
+    --color-accent-contrast: #000000;
+    --color-image-border: #000000;
+    --color-font: #ffffff;
+    --color-font-muted: #b3b3b3;
+    --color-surface: #141414;
+    --color-input: #0a0a0a;
+    --color-border: rgba(255, 255, 255, 0.16);
+    --color-danger-bg: rgba(127, 29, 29, 0.45);
+    --color-danger-border: rgba(239, 68, 68, 0.5);
+    --color-danger-text: #fecaca;
+    --color-secret-bg: rgba(255, 165, 0, 0.12);
+    --color-secret-border: rgba(255, 165, 0, 0.45);
+    --color-canvas-bg: #000000;
+    --color-canvas-label: rgba(255, 255, 255, 0.85);
+    --color-canvas-border: rgba(255, 255, 255, 0.22);
+  }
+
+  html.theme-light {
+    /* Palette adopted from syrustemplar.github.io/vtt/docs/css/styles.css (.theme-light Blue) */
+    --color-background-primary: #f7fbfc;
+    --color-background-nav: #a7b7c2;
+    --color-background-subnav: #b6c7d2;
+    --color-link: #184a72;
+    --color-link-hover: #b9d7ea;
+    --color-accent: #d23c27;
+    --color-accent-hover: #b7321f;
+    --color-accent-contrast: #ffffff;
+    --color-image-border: #000000;
+    --color-font: #000000;
+    --color-font-muted: #3b4b56;
+    --color-surface: #ffffff;
+    --color-input: #f7fbfc;
+    --color-border: rgba(24, 74, 114, 0.24);
+    --color-danger-bg: rgba(210, 60, 39, 0.12);
+    --color-danger-border: rgba(210, 60, 39, 0.45);
+    --color-danger-text: #991b1b;
+    --color-secret-bg: rgba(210, 60, 39, 0.08);
+    --color-secret-border: rgba(210, 60, 39, 0.4);
+    --color-canvas-bg: #f7fbfc;
+    --color-canvas-label: #184a72;
+    --color-canvas-border: rgba(24, 74, 114, 0.35);
+  }
+
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-background-primary);
+    color: var(--color-font);
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent);
+}
