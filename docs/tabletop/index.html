@@ -21,6 +21,18 @@
       href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <style>
+      html.theme-dark,
+      html.theme-dark body {
+        background-color: #000000;
+        color: #ffffff;
+      }
+      html.theme-light,
+      html.theme-light body {
+        background-color: #f7fbfc;
+        color: #000000;
+      }
+    </style>
     <script>
       (function () {
         try {
@@ -36,5 +48,28 @@
   <body class="antialiased">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <script>
+      (function () {
+        var rawEntry = document.querySelector('script[src="/src/main.tsx"]');
+        if (!rawEntry) return;
+        function openStaticDocs() {
+          var p = window.location.pathname;
+          var h = window.location.hash || '';
+          var q = window.location.search || '';
+          var isDm =
+            /\/dm(\.html|\/)?$/i.test(p) ||
+            /^#\/dm/i.test(h) ||
+            /(?:^\?|&)dm(?:=|&|$)/i.test(q) ||
+            /(?:^\?|&)role=dm(?:&|$)/i.test(q);
+          var target = isDm ? './docs/dm.html' : './docs/';
+          window.location.replace(target + q + h);
+        }
+        if (/\.github\.io$/i.test(window.location.hostname)) {
+          openStaticDocs();
+          return;
+        }
+        rawEntry.addEventListener('error', openStaticDocs);
+      })();
+    </script>
   </body>
 </html>

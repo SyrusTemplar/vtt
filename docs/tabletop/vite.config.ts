@@ -4,36 +4,59 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
+const rootDir = import.meta.dirname;
+
+function syncDir(srcDir: string, destDir: string): void {
+  if (!fs.existsSync(srcDir)) return;
+  fs.mkdirSync(destDir, {recursive: true});
+  fs.cpSync(srcDir, destDir, {recursive: true, force: true});
+}
+
 export default defineConfig(() => {
   return {
     base: './',
     plugins: [
       react(),
       tailwindcss(),
-      // Copies index.html to dm.html and 404.html so direct /dm, /dm.html, and SPA
-      // routes work cleanly on static GitHub Pages hosting.
+      // Builds dist/ and mirrors the pure static bundle into docs/ so GitHub Pages
+      // works whether deployed via GitHub Actions (dist/), branch /docs, or branch /(root).
       {
         name: 'github-pages-spa-entries',
         apply: 'build',
         closeBundle(error?: Error): void {
           if (error) return;
-          const distDir = path.resolve(__dirname, 'dist');
+          const distDir = path.resolve(rootDir, 'dist');
           const indexHtml = path.join(distDir, 'index.html');
-          if (fs.existsSync(indexHtml)) {
-            fs.copyFileSync(indexHtml, path.join(distDir, 'dm.html'));
-            fs.copyFileSync(indexHtml, path.join(distDir, '404.html'));
+          if (!fs.existsSync(indexHtml)) return;
+
+          const indexContent = fs.readFileSync(indexHtml, 'utf8');
+          fs.writeFileSync(path.join(distDir, 'dm.html'), indexContent, 'utf8');
+
+          // Redirect trailing /dm/ hits cleanly to dm.html before relative assets resolve
+          const dmSlashFix =
+            '<script>if(/\\/dm\\/$/i.test(location.pathname))location.replace(location.pathname.slice(0,-1)+".html"+location.search+location.hash);</script>';
+          const html404 = indexContent.replace('<head>', `<head>\n    ${dmSlashFix}`);
+          fs.writeFileSync(path.join(distDir, '404.html'), html404, 'utf8');
+
+          // Mirror clean static build output into docs/ for zero-build GitHub Pages hosting
+          const docsDir = path.resolve(rootDir, 'docs');
+          fs.rmSync(docsDir, {recursive: true, force: true});
+          fs.mkdirSync(docsDir, {recursive: true});
+          for (const entry of ['index.html', 'dm.html', '404.html', '.nojekyll']) {
+            const srcFile = path.join(distDir, entry);
+            if (fs.existsSync(srcFile)) {
+              fs.copyFileSync(srcFile, path.join(docsDir, entry));
+            }
           }
-          const srcAssets = path.resolve(__dirname, 'src/assets');
-          const distAssets = path.resolve(distDir, 'src/assets');
-          if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
-            fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
+          for (const folder of ['assets', 'images', 'maps']) {
+            syncDir(path.join(distDir, folder), path.join(docsDir, folder));
           }
         },
       },
     ],
     resolve: {
       alias: {
-        '@': path.resolve(__dirname, '.'),
+        '@': path.resolve(rootDir, '.'),
       },
     },
     server: {
