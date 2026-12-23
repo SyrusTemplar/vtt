@@ -93,7 +93,7 @@ const getFileTextOnlyCredits = ({file}) => {
 			if (ixCredits == null || ixCredits < 0) return;
 
 			const jsonAdventureBook = readJsonSync(`data/${meta.dir}/${meta.prop}-${head.id.toLowerCase()}.json`);
-			const entCredits = jsonAdventureBook.data?.[ixCredits];
+			const entCredits = jsonAdventureBook[`${meta.prop}Data`]?.find(corpusData => corpusData.id === head.id)?.data?.[ixCredits];
 			if (!entCredits) return;
 
 			out.push(entCredits);
@@ -175,9 +175,22 @@ const pMain = async () => {
 			.map(it => it.trim())
 			.filter(Boolean)
 		: [];
-	const wordsExistingSet = new Set(wordsExisting.map(it => it.toLowerCase()));
+	const wordsSeen = new Set(wordsExisting.map(it => it.toLowerCase()));
+
 	const toAdd = [...unknownWords]
-		.filter(it => !wordsExistingSet.has(it.toLowerCase()));
+		.sort(SortUtil.ascSortLower)
+		.reduce(
+			(accum, word) => {
+				const wordLower = word.toLowerCase();
+
+				if (wordsSeen.has(wordLower)) return accum;
+
+				wordsSeen.add(wordLower);
+				accum.push(word);
+				return accum;
+			},
+			[],
+		);
 
 	if (!toAdd.length) {
 		console.log(`No new words to trust in "${pathWords}".`);

@@ -2414,7 +2414,7 @@
 		"ver": "1.180.0",
 		"date": "2023-05-04",
 		"title": "Displaced",
-		"txt": "- Added \"Misplaced Monster Volume 1\" content\n- (Fixed typos/added tags)"
+		"txt": "- Added \"Misplaced Monsters Volume 1\" content\n- (Fixed typos/added tags)"
 	},
 	{
 		"ver": "1.181.0",
@@ -2425,7 +2425,7 @@
 	{
 		"ver": "1.181.1",
 		"date": "2023-05-11",
-		"txt": "- Added Misplaced Monster Volume 1 tokens\n- Fixed CR Scaler crash when scaling bonus-less damage to lower CR\n- (Brew) Added support for custom fonts\n- (Fixed typos/added tags)"
+		"txt": "- Added Misplaced Monsters Volume 1 tokens\n- Fixed CR Scaler crash when scaling bonus-less damage to lower CR\n- (Brew) Added support for custom fonts\n- (Fixed typos/added tags)"
 	},
 	{
 		"ver": "1.181.2",
@@ -3261,7 +3261,7 @@
 		"ver": "2.33.0",
 		"title": "Busman's (Summer) Holiday",
 		"date": "2026-07-27",
-		"txt": "- Overhauled and expanded DM Screen panel history functionality:\n  - Added \"Enable History\" and \"History Size\" settings (previously always enabled/10, respectively; these are retained as defaults)\n  - Added \"Preserve Embeds on Save Slot Change\" setting (disabled by default); when enabled, and when switching between save slots, embedded `iframe`s (e.g. Google Docs, YouTube videos) will remain loaded\n  - Added support for YouTube and Twitch panels in panel history (previously these were immediately deleted); closed YouTube and Twitch panels will now have their players temporarily removed from the page to prevent continued playback/streaming, but may be restored from history like any other panel\n  - Added placeholder text and better tooltips to panels in panel history\n  - Fixed YouTube panels eating drag events, preventing them from being re-positioned once playing\n  - Fixed embedded `iframe` panel state being reset when re-positioning (which would notably restart YouTube and Twitch panels)\n- Added rudimentary \"Download as Markdown\" to Classes page \"Other Options\" menu (previously \"Settings\" menu)\n- Added \"Download as Markdown\" button to list page \"Other Options\" menus, removing the need to first open the Markdown view\n- Added Sublist (i.e., \"Pin\") and Printer View support to Names and Encounter Generator pages\n- Improved quality of various images, and made use of various un-used images not referenced in the site's data\n- Added CTRL+click to adventure/book headers, to update browser URL to clicked link\n- Reworked Adventure/Book page embedded statblock support to fix various bugs:\n  - Capped embedded statblock height to pre-defined values, preventing layout shifts/re-renders during scrolling, and preventing cascading viewport movement due to repeated layout shifts\n    - The old \"bad\" behavior may be re-gained by SHIFT-clicking a capped header, which will un-cap the height of every embedded statblock on the page. _[My sincerest apologies to those who preferred the bugged version.]_\n  - Improved embedded statblock header titles, and added tooltip text\n  - Added SHIFT-click to expand/collapse all embedded statblocks (and switched general header expand/collapse-all to SHIFT-click; previously CTRL)\n  - Fixed embedded statblock rendering potentially hijacking header identifiers, preventing contents clicks from scrolling to the correct header\n  - Fixed fast-scrolling up/down the page triggering lazy-loading of content which was no longer visible\n- Fixed list page search indexing unwanted values (URL; page number)\n- Fixed crash when rendering a single entity to Markdown via list page Book Views\n- Fixed Classes page having inconsistent subclass-retention behavior when clicking list items vs. pressing `J`/`K` (fixing the latter)\n- Fixed DM Screen \"Paste image URL\" input failing to clear after image was added\n- (Brew) Added support for rudimentary `\"initiative\"` field on `\"SHIP\"`-type `\"vehicle\"`s\n- (Brew) Added support for rendering vehicle terrain\n- (Brew) Fixed JSON cleaner affecting local `[homebrew|prerelease]/index.json` files; added `prerelease/` dir to list of cleaned dirs\n- (Brew) Fixed crash when handling various `@tag`s with missing data, or `@recharge` tags with invadlid data\n- (Fixed typos/added tags)"
+		"txt": "- Overhauled and expanded DM Screen panel history functionality:\n  - Added \"Enable History\" and \"History Size\" settings (previously always enabled/10, respectively; these are retained as defaults)\n  - Added \"Preserve Embeds on Save Slot Change\" setting (disabled by default); when enabled, and when switching between save slots, embedded `iframe`s (e.g. Google Docs, YouTube videos) will remain loaded\n  - Added support for YouTube and Twitch panels in panel history (previously these were immediately deleted); closed YouTube and Twitch panels will now have their players temporarily removed from the page to prevent continued playback/streaming, but may be restored from history like any other panel\n  - Added placeholder text and better tooltips to panels in panel history\n  - Fixed YouTube panels eating drag events, preventing them from being re-positioned once playing\n  - Fixed embedded `iframe` panel state being reset when re-positioning (which would notably restart YouTube and Twitch panels)\n- Added rudimentary \"Download as Markdown\" to Classes page \"Other Options\" menu (previously \"Settings\" menu)\n- Added \"Download as Markdown\" button to list page \"Other Options\" menus, removing the need to first open the Markdown view\n- Added Sublist (i.e., \"Pin\") and Printer View support to Names and Encounter Generator pages\n- Improved quality of various images, and made use of various un-used images not referenced in the site's data\n- Added CTRL+click to adventure/book headers, to update browser URL to clicked link\n- Reworked Adventure/Book page embedded statblock support to fix various bugs:\n  - Capped embedded statblock height to pre-defined values, preventing layout shifts/re-renders during scrolling, and preventing cascading viewport movement due to repeated layout shifts\n    - The old \"bad\" behavior may be re-gained by SHIFT-clicking a capped header, which will un-cap the height of every embedded statblock on the page. _[My sincerest apologies to those who preferred the bugged version.]_\n  - Improved embedded statblock header titles, and added tooltip text\n  - Added SHIFT-click to expand/collapse all embedded statblocks (and switched general header expand/collapse-all to SHIFT-click; previously CTRL)\n  - Fixed embedded statblock rendering potentially hijacking header identifiers, preventing contents clicks from scrolling to the correct header\n  - Fixed fast-scrolling up/down the page triggering lazy-loading of content which was no longer visible\n- Fixed list page search indexing unwanted values (URL; page number)\n- Fixed crash when rendering a single entity to Markdown via list page Book Views\n- Fixed Classes page having inconsistent subclass-retention behavior when clicking list items vs. pressing `J`/`K` (fixing the latter)\n- Fixed DM Screen \"Paste image URL\" input failing to clear after image was added\n- (Brew) Added support for rudimentary `\"initiative\"` field on `\"SHIP\"`-type `\"vehicle\"`s\n- (Brew) Added support for rendering vehicle terrain\n- (Brew) Fixed JSON cleaner affecting local `[homebrew|prerelease]/index.json` files; added `prerelease/` dir to list of cleaned dirs\n- (Brew) Fixed crash when handling various `@tag`s with missing data, or `@recharge` tags with invalid data\n- (Fixed typos/added tags)"
 	},
 	{
 		"ver": "2.33.1",
@@ -3311,5 +3311,72 @@
 		"ver": "2.36.1",
 		"date": "2026-09-23",
 		"txt": "- Fixed Ability Score filters failing to apply\n- Fixed Recipes page failing to pluralize units in some cases\n- (Fixed typos/added tags)"
+	},
+	{
+		"ver": "2.37.0",
+		"date": "2026-10-08",
+		"title": "Delicious Leftovers",
+		"txt": "- Added _Red Wizards' Gambit_ content _[for now; this may be moved out and marked as \"partnered\" depending on volume of seasonal adventure releases]_\n- Added _Heroes' Feast: Legends of the Table_ content (thanks @ Lyra)\n- Added page numbers to _Arcana Unleashed_/_Arcana Unleashed: Deadfall_ content (thanks @ Lyra)\n- Added latest _Player's Handbook ('24)_ errata\n- Added \"Enable Light Theme on Copy/Save\" button to \"Export as Image\" list page modal, allowing the functionality to be used on mobile\n- Fixed Bestiary page \"Equipment\" filter showing junk source text\n- Fixed DM Screen Dynamic Map Viewer crashing with infinite-recursion error\n- Fixed \"Table View\" crash when opened with no entities pinned\n- Fixed various minor print styling issues\n- (Brew) Added `entries` support to JSON prettifier\n- (Brew) Added \"Initiative\" section to Creature Homebrew Builder\n- (Brew) Added support for more `@*Fluff` tags\n- (Brew) Reworked Renderer Demo page to support multiple samples; improve error handling\n- (Brew) Fixed Creature Homebrew Builder generating 5e-style attacks when in 5.5e mode\n- (Fixed typos/added tags)"
+	},
+	{
+		"ver": "2.38.0",
+		"date": "2026-10-14",
+		"title": "Laboratory Maniac",
+		"txt": "- Added _Project_Lamordia_ content\n- Added Markdown export support for embedded statblocks to Adventure/Book pages\n- (Brew) Added schema validation to Renderer Demo input (thanks @ Lyra for the prototype)\n- (Brew) Improved Species Text Converter `\"resist\"` handling\n- (Brew) Fixed Text Converter and Renderer Demo \"white flash\" on initial load\n- (Brew) Fixed JSON prettifier attempting to run on blocklisted directories\n- (Fixed typos/added tags)"
+	},
+	{
+		"ver": "2.39.0",
+		"date": "2026-10-24",
+		"title": "Message in a Bottle",
+		"txt": "- Added _Shadows of Sithicus_ content\n- Added Dynamic Map Viewer support; tokens to _Project_Lamordia_\n- Added flyout hover window to Omnisearch results when navigating by keyboard, on sufficiently wide screens\n- Added \"Targets Willing Creatures\" and \"Targets Allies\" filters to Spells page\n- Fixed Optional Features page \"Prerequisite\" failing to apply spells filter, and improved rendering of spell choice filter items\n- (Brew) Added keyboard shortcut for Renderer Demo \"Format\" button\n- (Brew) Added \"JSON (All)\" button to Homebrew Builder, which downloads a JSON containing all entity types for the currently-active source (rather than the old \"JSON [(Mode)]\" button, which downloads for currently-selected source _and active mode_ only)\n- (Brew) Fixed crash when attempting to render legendary group embeds\n- (Fixed typos/added tags)"
+	},
+	{
+		"ver": "2.39.1",
+		"date": "2026-11-02",
+		"txt": "- Added more DMG'24 item images\n- Added \"Download as Markdown\" to all list page Printer Views\n- Moved DM Screen Initiative Tracker \"Import Settings\" into subsection of main \"Settings\"\n- Fixed Omnisearch backing (notably used in the DM Screen) over-zealously stripping diacritics, which resulted in un-loadable entries appearing in search results\n- Fixed page scrolling to top when viewing new statblock on mobile\n- Fixed crash when loading item group fluff in hover windows\n- Fixed Markdown rendering of creature ability scores; flowchart blocks\n- (Brew) Added \"Loaded\" column; filter to Get Homebrew modal. Note that the \"View JSON\" link is now part of the expandable preview.\n- (Brew) Improved generated JSON `@tag` accuracy, and slightly increased coverage (most notably for items)\n- (Brew) Fixed Spells page Printer View sorting in the presence of homebrew\n- (Fixed typos/added tags)"
+	},
+	{
+		"ver": "2.40.0",
+		"date": "2026-11-04",
+		"title": "Corporate Need",
+		"titleAlt": "Enshittified",
+		"txt": "- Added _D&D: World of Warcraft_ content\n  - _[Note that WoW-specific classes do not currently contain all the subclasses that they could/should. This will be fixed Eventually:tm:]_\n- Added _World of Warcraft: Icecrown Citadel_ content\n- Added \"ALT to intersect\" to \"Select...\" menu options in Source Filters\n- (Brew) Added support for tool proficiency feature prerequisites\n- (Brew) Improved coverage and accuracy of various Text Converters (including, but not limited to: complex ability score prerequisites; tool proficiency prerequisites; species prerequisites; species tool proficiency)\n- (Fixed typos/added tags)"
+	},
+	{
+		"ver": "2.40.1",
+		"date": "2026-11-06",
+		"txt": "- Added Dynamic Map Viewer support to _D&D: World of Warcraft_ and _World of Warcraft: Icecrown Citadel_ content\n- Added \"Hero Class\" (default ignore) and \"Reskin\" (default off) filters to the Classes page\n- Added WoW subclasses to PHB'24 versions of their respective classes _[except those from Hero Classes]_\n- Added \"Universes Beyond\" category to Source filters\n- (Fixed Docker image build timing hack (thanks @ alterNERDtive))\n- (Fixed typos/added tags)"
+	},
+	{
+		"ver": "2.41.0",
+		"date": "2026-11-08",
+		"title": "Prep Into Coin",
+		"txt": "- Added _World of Warcraft: Deadmines Dungeon_ content\n- Fixed creature spell-level scaling failing to update roller display text in some cases\n- Fixed Classes page failing to set filters to allow subclass when navigating to a filtered-out subclass in more cases\n- (Fixed typos/added tags)"
+	},
+	{
+		"ver": "2.41.1",
+		"date": "2026-11-17",
+		"txt": "- Added \"Copy as Markdown\" button to list page kebab menu\n- Added \"Copy Source Data\"/\"Download Source Data\" buttons to list page kebab menu\n- Added \"Food\"/\"Drink\" Miscellaneous filters to Items page\n- (Brew) Added rudimentary homebrew file validation/display to Renderer Demo\n- (Fixed typos/added tags)"
+	},
+	{
+		"ver": "2.41.2",
+		"date": "2026-11-19",
+		"txt": "- Added _D&D: World of Warcraft_ tokens\n- (Fixed typos/added tags)"
+	},
+	{
+		"ver": "2.41.3",
+		"date": "2026-11-23",
+		"txt": "- Fixed Adventure/Book pages navigating to wrong search result in full-text mode\n- (Brew) Added support for non-standard creature lair types\n- (Fixed typos/added tags)"
+	},
+	{
+		"ver": "2.41.4",
+		"date": "2026-12-01",
+		"txt": "- Added _World of Warcraft Dungeon Master's Screen_ (thanks @ Lyra)\n- Improved performance of initial list-page renders (most notably on the Bestiary and Spells pages)\n- Fixed use of \"password\" fields, to avoid confusing password management extensions\n- Fixed various mobile-specific page-sizing issues _[hopefully]_\n- (Brew) Expanded Creature Text Converter tagging coverage\n- (Fixed typos/added tags)"
+	},
+	{
+		"ver": "2.42.0",
+		"title": "Emplaced",
+		"date": "2026-12-05",
+		"txt": "- Added _Misplaced Monsters: Volume 2_ content\n- Added remaining tokens to _World of Warcraft_ bestiary content\n- Fixed blocklisting a sub-species having no effect\n- (Fixed typos/added tags)"
 	}
 ]

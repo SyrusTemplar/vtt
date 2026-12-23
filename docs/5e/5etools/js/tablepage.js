@@ -48,7 +48,7 @@ class _GroupHeaderManager {
 		this._btnHeader = veT`<div class="ve-lst__item-group-header ve-mt-3 ve-split-v-center ve-py-1 ve-no-select ve-clickable" title="SHIFT to Toggle All">
 			<div class="ve-split-v-center ve-w-100 ve-min-w-0 ve-mr-2">
 				<div class="ve-bold">${ent.name}</div>
-				<div class="${Parser.sourceJsonToSourceClassname(ent.source)}" title="${Parser.sourceJsonToFull(ent.source).qq()}">${Parser.sourceJsonToAbv(ent.source)}</div>
+				<div class="${Parser.sourceJsonToSourceClassname(ent.source)}" title="${Parser.sourceJsonToFull(ent.source).qq()}">${Parser.sourceJsonToAbv(ent.source).qq()}</div>
 			</div>
 			${this._dispShowHide}
 		</div>`
@@ -116,6 +116,7 @@ export class TableListPage extends ListPage {
 						const out = MiscUtil.copyFast(group);
 						delete out.tables;
 						Object.assign(out, MiscUtil.copyFast(tbl));
+						out.__prop = this._dataProps[0];
 						return out;
 					});
 			})
@@ -161,7 +162,7 @@ export class TableListPage extends ListPage {
 			const displayName = this._getDisplayName(ent);
 			const hash = UrlUtil.autoEncodeHash(ent);
 
-			const ele = veT`<div class="ve-lst__row ve-flex-col">
+			const fnGetEle = () => veT`<div class="ve-lst__row ve-flex-col">
 				<a href="#${hash}" class="ve-lst__row-border ve-lst__row-inner">${displayName}</a>
 			</div>`
 				.vee.onn("contextmenu", evt => this._openContextMenu(evt, this._listMetas[headerId].list, listItem))
@@ -169,7 +170,7 @@ export class TableListPage extends ListPage {
 
 			const listItem = new ListItem({
 				id: i,
-				ele,
+				fnGetEle,
 				name: displayName,
 				values: {},
 				data: {
@@ -253,7 +254,7 @@ export class TableListPage extends ListPage {
 
 		const entry = row.resultAttitude
 			.replace(/{@dice (?<text>[^}]+)}/g, (...m) => {
-				const [rollText, displayText] = Renderer.splitTagByPipe(m.last().text);
+				const [rollText, displayText] = Renderer.splitTagByPipe(m.at(-1).text);
 				diceTagMetas.push({rollText, displayText});
 
 				const res = doRoll(rollText);

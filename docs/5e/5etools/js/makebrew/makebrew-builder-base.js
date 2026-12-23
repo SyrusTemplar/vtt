@@ -346,6 +346,7 @@ export class BuilderBase extends ProxyBase {
 			ents: entities,
 			prop: this._prop,
 			pFnGetFluff: this._pFnGetFluff,
+			isIncludeFluff: !!this._pFnGetFluff,
 		});
 		DataUtil.userDownloadText(`${DataUtil.getCleanFilename(BrewUtil2.sourceJsonToFull(this._ui.source))}.md`, mdOut);
 	}
@@ -404,8 +405,8 @@ export class BuilderBase extends ProxyBase {
 			entries: [
 				{
 					type: "statblockInline",
-					dataType: this._prop,
-					data: entry,
+					statblockType: this._prop,
+					statblockData: entry,
 				},
 			],
 		});
@@ -494,7 +495,13 @@ export class BuilderBase extends ProxyBase {
 		const out = this._ui._getJsonOutputTemplate();
 		out[this._prop] = entities
 			.map(entry => PropOrder.getOrdered(DataUtil.cleanJson(MiscUtil.copy(entry)), this._prop));
-		DataUtil.userDownload(DataUtil.getCleanFilename(BrewUtil2.sourceJsonToFull(this._ui.source)), out);
+		DataUtil.userDownload(
+			DataUtil.getCleanFilename(BrewUtil2.sourceJsonToFull(this._ui.source)),
+			out,
+			{
+				isSkipAdditionalMetadata: true,
+			},
+		);
 	}
 
 	reset ({isResetAllMeta = false} = {}) {
@@ -568,7 +575,7 @@ export class BuilderBase extends ProxyBase {
 	}
 
 	_getAsMarkdown (ent) {
-		return RendererMarkdown.get().render({entries: [{type: "statblockInline", dataType: this._prop, data: ent}]});
+		return RendererMarkdown.get().render({entries: [{type: "statblockInline", statblockType: this._prop, statblockData: ent}]});
 	}
 
 	// TODO use this in creature builder

@@ -1,6 +1,6 @@
 {
 	"_meta": {
-		"referenceSources": {
+		"otherSources": {
 			"monster": {
 				"XMM": "RHW"
 			}
@@ -757,6 +757,9 @@
 			"name": "Boneless",
 			"source": "RHW",
 			"page": 238,
+			"referenceSources": [
+				"SoS"
+			],
 			"size": [
 				"M"
 			],
@@ -1607,6 +1610,9 @@
 			"name": "Death's Head",
 			"source": "RHW",
 			"page": 242,
+			"referenceSources": [
+				"SoS"
+			],
 			"size": [
 				"T"
 			],
@@ -1687,6 +1693,9 @@
 			"name": "Death's Head Tree",
 			"source": "RHW",
 			"page": 243,
+			"referenceSources": [
+				"SoS"
+			],
 			"size": [
 				"H"
 			],
@@ -3375,7 +3384,13 @@
 				"psychic"
 			],
 			"conditionImmune": [
-				"charmed"
+				{
+					"conditionImmune": [
+						"charmed"
+					],
+					"note": "(with {@spell Mind Blank|XPHB})",
+					"cond": true
+				}
 			],
 			"languages": [
 				"Abyssal",
@@ -6546,6 +6561,9 @@
 			"name": "Priest of Osybus",
 			"source": "RHW",
 			"page": 261,
+			"referenceSources": [
+				"SoS"
+			],
 			"size": [
 				"S",
 				"M"
@@ -6654,7 +6672,7 @@
 				{
 					"name": "Soul Tattoo {@recharge 5}",
 					"entries": [
-						"The priest magically animates a soul tattoo on its body that becomes a Shadow in an unoccupied space within 5 feet of the priest. The shadow takes its turn immediately after the priest on the same {@variantrule Initiative|XPHB} count, and it obeys the priest. The shadow remains animate until it is destroyed, it is more than 120 feet from the priest, the priest dies, or the priest uses this {@variantrule Bonus Action|XPHB} again."
+						"The priest magically animates a soul tattoo on its body that becomes a {@creature Shadow|XMM} in an unoccupied space within 5 feet of the priest. The shadow takes its turn immediately after the priest on the same {@variantrule Initiative|XPHB} count, and it obeys the priest. The shadow remains animate until it is destroyed, it is more than 120 feet from the priest, the priest dies, or the priest uses this {@variantrule Bonus Action|XPHB} again."
 					]
 				}
 			],
@@ -6985,7 +7003,7 @@
 				{
 					"name": "Dreadful Swipe",
 					"entries": [
-						"{@atkr m} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 5 ft. {@h}{@dice 1d4} plus your Intelligence modifier Necrotic damage, and the target can't take {@action Opportunity Attack|XPHB|Opportunity Attacks} until the start of its next turn."
+						"{@atkr m} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 5 ft. {@h}{@damage 1d4} plus your Intelligence modifier Necrotic damage, and the target can't take {@action Opportunity Attack|XPHB|Opportunity Attacks} until the start of its next turn."
 					]
 				}
 			],
@@ -7228,7 +7246,7 @@
 				{
 					"name": "Haunter's Spear",
 					"entries": [
-						"{@atk m,r} +9, reach 10 ft. or range 60 ft. {@h}14 ({@damage 2d8 + 5}) Piercing damage plus 10 ({@damage 3d6}) Psychic damage. Additionally, the target is cursed by the nightmare if it isn't already. Until this curse ends, finishing a {@variantrule Long Rest|XPHB} doesn't reduce the target's {@condition Exhaustion|XPHB} level."
+						"{@atk m,r} {@hit 9}, reach 10 ft. or range 60 ft. {@h}14 ({@damage 2d8 + 5}) Piercing damage plus 10 ({@damage 3d6}) Psychic damage. Additionally, the target is cursed by the nightmare if it isn't already. Until this curse ends, finishing a {@variantrule Long Rest|XPHB} doesn't reduce the target's {@condition Exhaustion|XPHB} level."
 					]
 				},
 				{
@@ -8342,6 +8360,9 @@
 			"name": "Strigoi",
 			"source": "RHW",
 			"page": 270,
+			"referenceSources": [
+				"SoS"
+			],
 			"size": [
 				"M"
 			],
@@ -8571,6 +8592,9 @@
 			"name": "Swarm of Infesting Insects",
 			"source": "RHW",
 			"page": 271,
+			"referenceSources": [
+				"SoS"
+			],
 			"size": [
 				"M"
 			],
@@ -8768,6 +8792,9 @@
 			],
 			"source": "RHW",
 			"page": 282,
+			"referenceSources": [
+				"SoS"
+			],
 			"size": [
 				"M"
 			],
@@ -8982,6 +9009,9 @@
 			"name": "Vampire Mind Flayer",
 			"source": "RHW",
 			"page": 276,
+			"referenceSources": [
+				"SoS"
+			],
 			"size": [
 				"M"
 			],
@@ -9808,6 +9838,9 @@
 			"name": "Wereraven",
 			"source": "RHW",
 			"page": 280,
+			"referenceSources": [
+				"SoS"
+			],
 			"size": [
 				"S",
 				"M"
@@ -10294,6 +10327,9 @@
 			],
 			"source": "RHW",
 			"page": 283,
+			"referenceSources": [
+				"SoS"
+			],
 			"size": [
 				"H"
 			],

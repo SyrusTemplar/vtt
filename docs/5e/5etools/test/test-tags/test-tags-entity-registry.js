@@ -73,7 +73,7 @@ export class TagTestUrlLookup {
 		const primaryIndex = Omnidexer.decompressIndex(await utS.UtilSearchIndex.pGetIndex({doLogging: false, noFilter: true}));
 		primaryIndex
 			.forEach(indexItem => this._addIndexItem(indexItem));
-		const secondaryIndexItem = Omnidexer.decompressIndex(await utS.UtilSearchIndex.pGetIndexAdditional(Parser.CAT_ID_ITEM, {baseIndex: primaryIndex.last().id + 1, doLogging: false}));
+		const secondaryIndexItem = Omnidexer.decompressIndex(await utS.UtilSearchIndex.pGetIndexAdditional(Parser.CAT_ID_ITEM, {baseIndex: primaryIndex.at(-1).id + 1, doLogging: false}));
 		secondaryIndexItem
 			.forEach(indexItem => this._addIndexItem(indexItem));
 
@@ -130,12 +130,7 @@ export class TagTestUrlLookup {
 	}
 
 	async _pInit_pPopulateUrlsAdditionalFluff () {
-		// TODO(Future) revise/expand
-		for (const prop of [
-			"monsterFluff",
-			"raceFluff",
-			"crochetPatternFluff",
-		]) {
+		for (const prop of Renderer.tag.TAGS.filter(it => it.tag.endsWith("Fluff")).map(it => it.page)) {
 			[
 				...(await DataLoader.pCacheAndGetAllSite(prop)),
 				...(await DataLoader.pCacheAndGetAllPrerelease(prop)),

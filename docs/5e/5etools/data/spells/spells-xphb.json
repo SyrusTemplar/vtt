@@ -425,7 +425,8 @@
 			],
 			"miscTags": [
 				"SGT",
-				"UA"
+				"UA",
+				"WLT"
 			],
 			"areaTags": [
 				"MT"
@@ -1074,7 +1075,8 @@
 			"miscTags": [
 				"PRM",
 				"PS",
-				"UA"
+				"UA",
+				"WLT"
 			],
 			"areaTags": [
 				"MT"
@@ -1124,13 +1126,13 @@
 				{
 					"type": "table",
 					"caption": "Omens",
-					"colStyles": [
-						"col-4",
-						"col-8"
-					],
 					"colLabels": [
 						"Omen",
 						"For Results That Will Be..."
+					],
+					"colStyles": [
+						"col-4",
+						"col-8"
 					],
 					"rows": [
 						[
@@ -1196,6 +1198,7 @@
 				"necrotic"
 			],
 			"miscTags": [
+				"ALT",
 				"HL"
 			],
 			"areaTags": [
@@ -1241,7 +1244,8 @@
 				"poison"
 			],
 			"miscTags": [
-				"ADV"
+				"ADV",
+				"ALT"
 			],
 			"areaTags": [
 				"S"
@@ -1441,6 +1445,9 @@
 			"conditionInflict": [
 				"incapacitated"
 			],
+			"savingThrow": [
+				"charisma"
+			],
 			"miscTags": [
 				"AAD"
 			]
@@ -1546,7 +1553,8 @@
 				"You touch a willing creature. Until the spell ends, the target's skin assumes a bark-like appearance, and the target has an {@variantrule Armor Class|XPHB} of 17 if its AC is lower than that."
 			],
 			"miscTags": [
-				"MAC"
+				"MAC",
+				"WLT"
 			],
 			"areaTags": [
 				"ST"
@@ -1634,6 +1642,9 @@
 			},
 			"entries": [
 				"You touch a willing Beast. For the duration, you can perceive through the Beast's senses as well as your own. When perceiving through the Beast's senses, you benefit from any special senses it has."
+			],
+			"miscTags": [
+				"WLT"
 			],
 			"areaTags": [
 				"ST"
@@ -2437,6 +2448,10 @@
 					]
 				}
 			],
+			"conditionImmune": [
+				"charmed",
+				"frightened"
+			],
 			"savingThrow": [
 				"charisma"
 			],
@@ -2851,7 +2866,8 @@
 				"An aura radiates from you in a 30-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} for the duration. While in the aura, you and your allies have {@variantrule Advantage|XPHB} on saving throws against spells and other magical effects. When an affected creature makes a saving throw against a spell or magical effect that allows a save to take only half damage, it takes no damage if it succeeds on the save."
 			],
 			"miscTags": [
-				"ADV"
+				"ADV",
+				"ALT"
 			],
 			"areaTags": [
 				"S"
@@ -3282,11 +3298,7 @@
 			},
 			"duration": [
 				{
-					"type": "timed",
-					"duration": {
-						"type": "minute",
-						"amount": 1
-					}
+					"type": "instant"
 				}
 			],
 			"meta": {
@@ -3549,13 +3561,13 @@
 				"Each creature in a 10-foot-radius {@variantrule Sphere [Area of Effect]|XPHB|Sphere} centered on a point you choose within range must succeed on a Wisdom saving throw, or that target can't take Bonus Actions or Reactions and must roll {@dice 1d10} at the start of each of its turns to determine its behavior for that turn, consulting the table below.",
 				{
 					"type": "table",
-					"colStyles": [
-						"col-2 text-center",
-						"col-10"
-					],
 					"colLabels": [
 						"1d10",
 						"Behavior for the Turn"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
 					],
 					"rows": [
 						[
@@ -4408,13 +4420,13 @@
 				{
 					"type": "table",
 					"caption": "Precipitation",
-					"colStyles": [
-						"col-2 text-center",
-						"col-10"
-					],
 					"colLabels": [
 						"Stage",
 						"Condition"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
 					],
 					"rows": [
 						[
@@ -4442,13 +4454,13 @@
 				{
 					"type": "table",
 					"caption": "Temperature",
-					"colStyles": [
-						"col-2 text-center",
-						"col-10"
-					],
 					"colLabels": [
 						"Stage",
 						"Condition"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
 					],
 					"rows": [
 						[
@@ -4480,13 +4492,13 @@
 				{
 					"type": "table",
 					"caption": "Wind",
-					"colStyles": [
-						"col-2 text-center",
-						"col-10"
-					],
 					"colLabels": [
 						"Stage",
 						"Condition"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
 					],
 					"rows": [
 						[
@@ -4815,13 +4827,13 @@
 				{
 					"type": "table",
 					"caption": "Materials",
-					"colStyles": [
-						"col-6",
-						"col-6"
-					],
 					"colLabels": [
 						"Material",
 						"Duration"
+					],
+					"colStyles": [
+						"col-6",
+						"col-6"
 					],
 					"rows": [
 						[
@@ -4950,7 +4962,8 @@
 				"radiant"
 			],
 			"miscTags": [
-				"AAD"
+				"AAD",
+				"ALT"
 			],
 			"areaTags": [
 				"S"
@@ -5143,6 +5156,9 @@
 			],
 			"entries": [
 				"For the duration, a willing creature you touch has {@sense Darkvision|XPHB} with a range of 150 feet."
+			],
+			"miscTags": [
+				"WLT"
 			],
 			"areaTags": [
 				"ST"
@@ -5635,7 +5651,8 @@
 				"force"
 			],
 			"miscTags": [
-				"TP"
+				"TP",
+				"WLT"
 			]
 		},
 		{
@@ -6091,13 +6108,13 @@
 				{
 					"type": "table",
 					"caption": "Divine Word Effects",
-					"colStyles": [
-						"col-2 text-center",
-						"col-10"
-					],
 					"colLabels": [
 						"Hit Points",
 						"Effect"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
 					],
 					"rows": [
 						[
@@ -6380,6 +6397,9 @@
 			"savingThrow": [
 				"dexterity"
 			],
+			"miscTags": [
+				"WLT"
+			],
 			"areaTags": [
 				"N",
 				"ST"
@@ -6449,10 +6469,7 @@
 				}
 			],
 			"range": {
-				"type": "point",
-				"distance": {
-					"type": "self"
-				}
+				"type": "special"
 			},
 			"components": {
 				"v": true,
@@ -6479,6 +6496,9 @@
 			],
 			"savingThrow": [
 				"wisdom"
+			],
+			"miscTags": [
+				"WLT"
 			],
 			"areaTags": [
 				"ST"
@@ -7136,7 +7156,8 @@
 					"type": "timed",
 					"duration": {
 						"type": "hour",
-						"amount": 8
+						"amount": 8,
+						"upTo": true
 					}
 				}
 			],
@@ -7160,7 +7181,8 @@
 			],
 			"miscTags": [
 				"PS",
-				"SCT"
+				"SCT",
+				"WLT"
 			]
 		},
 		{
@@ -7638,6 +7660,9 @@
 			"conditionInflict": [
 				"blinded",
 				"incapacitated"
+			],
+			"miscTags": [
+				"WLT"
 			],
 			"areaTags": [
 				"ST"
@@ -8273,7 +8298,7 @@
 			"srd52": true,
 			"basicRules2024": true,
 			"level": 2,
-			"school": "C",
+			"school": "V",
 			"time": [
 				{
 					"number": 1,
@@ -8440,7 +8465,8 @@
 				}
 			],
 			"miscTags": [
-				"SCT"
+				"SCT",
+				"WLT"
 			],
 			"areaTags": [
 				"ST"
@@ -8658,7 +8684,8 @@
 				"You touch a willing creature and bestow a limited ability to see into the immediate future. For the duration, the target has {@variantrule Advantage|XPHB} on {@variantrule D20 Test|XPHB|D20 Tests}, and other creatures have {@variantrule Disadvantage|XPHB} on attack rolls against it. The spell ends early if you cast it again."
 			],
 			"miscTags": [
-				"ADV"
+				"ADV",
+				"WLT"
 			],
 			"areaTags": [
 				"ST"
@@ -8771,7 +8798,8 @@
 				"restrained"
 			],
 			"miscTags": [
-				"SCT"
+				"SCT",
+				"WLT"
 			],
 			"areaTags": [
 				"ST"
@@ -8876,12 +8904,18 @@
 					]
 				}
 			],
+			"damageResist": [
+				"bludgeoning",
+				"piercing",
+				"slashing"
+			],
 			"conditionImmune": [
 				"prone"
 			],
 			"miscTags": [
 				"ADV",
-				"SCT"
+				"SCT",
+				"WLT"
 			],
 			"areaTags": [
 				"ST"
@@ -9029,6 +9063,7 @@
 				"s": true,
 				"m": {
 					"text": "2 Copper Pieces, which the spell consumes",
+					"cost": 2,
 					"consume": true
 				}
 			},
@@ -9726,6 +9761,9 @@
 			"entries": [
 				"You touch a willing creature and choose a skill. Until the spell ends, the creature adds {@dice 1d4} to any ability check using the chosen skill."
 			],
+			"miscTags": [
+				"WLT"
+			],
 			"areaTags": [
 				"ST"
 			]
@@ -10031,27 +10069,37 @@
 			],
 			"damageResist": [
 				"acid",
+				"bludgeoning",
 				"cold",
 				"fire",
 				"force",
 				"lightning",
 				"necrotic",
+				"piercing",
 				"poison",
 				"psychic",
 				"radiant",
+				"slashing",
 				"thunder"
 			],
 			"damageVulnerable": [
 				"acid",
+				"bludgeoning",
 				"cold",
 				"fire",
 				"force",
 				"lightning",
 				"necrotic",
+				"piercing",
 				"poison",
 				"psychic",
 				"radiant",
+				"slashing",
 				"thunder"
+			],
+			"conditionImmune": [
+				"charmed",
+				"frightened"
 			],
 			"affectsCreatureType": [
 				"aberration",
@@ -10204,7 +10252,8 @@
 			"miscTags": [
 				"ADV",
 				"MAC",
-				"SGT"
+				"SGT",
+				"WLT"
 			],
 			"areaTags": [
 				"ST"
@@ -10472,7 +10521,7 @@
 				"You conjure a feast that appears on a surface in an unoccupied 10-foot {@variantrule Cube [Area of Effect]|XPHB|Cube} next to you. The feast takes 1 hour to consume and disappears at the end of that time, and the beneficial effects don't set in until this hour is over. Up to twelve creatures can partake of the feast.",
 				"A creature that partakes gains several benefits, which last for 24 hours. The creature has {@variantrule Resistance|XPHB} to Poison damage, and it has {@variantrule Immunity|XPHB} to the {@condition Frightened|XPHB} and {@condition Poisoned|XPHB} conditions. Its {@variantrule Hit Points|XPHB|Hit Point} maximum also increases by {@dice 2d10}, and it gains the same number of {@variantrule Hit Points|XPHB}."
 			],
-			"damageImmune": [
+			"damageResist": [
 				"poison"
 			],
 			"conditionImmune": [
@@ -10539,7 +10588,8 @@
 			],
 			"miscTags": [
 				"SCT",
-				"THP"
+				"THP",
+				"WLT"
 			],
 			"areaTags": [
 				"ST"
@@ -11634,7 +11684,8 @@
 				}
 			],
 			"miscTags": [
-				"SCT"
+				"SCT",
+				"WLT"
 			],
 			"areaTags": [
 				"ST"
@@ -12302,7 +12353,8 @@
 				"You touch a willing creature who isn't wearing armor. Until the spell ends, the target's base AC becomes 13 plus its Dexterity modifier. The spell ends early if the target dons armor."
 			],
 			"miscTags": [
-				"MAC"
+				"MAC",
+				"WLT"
 			],
 			"areaTags": [
 				"ST"
@@ -12417,6 +12469,10 @@
 						"The duration increases by 1 hour for each spell slot level above 3."
 					]
 				}
+			],
+			"conditionImmune": [
+				"charmed",
+				"frightened"
 			],
 			"savingThrow": [
 				"charisma"
@@ -13242,6 +13298,9 @@
 			"conditionImmune": [
 				"charmed"
 			],
+			"miscTags": [
+				"WLT"
+			],
 			"areaTags": [
 				"ST"
 			]
@@ -13270,7 +13329,11 @@
 			},
 			"duration": [
 				{
-					"type": "instant"
+					"type": "timed",
+					"duration": {
+						"type": "round",
+						"amount": 1
+					}
 				}
 			],
 			"entries": [
@@ -14039,7 +14102,8 @@
 				"For the duration, you hide a target that you touch from Divination spells. The target can be a willing creature, or it can be a place or an object no larger than 10 feet in any dimension. The target can't be targeted by any Divination spell or perceived through magical scrying sensors."
 			],
 			"miscTags": [
-				"OBJ"
+				"OBJ",
+				"WLT"
 			],
 			"areaTags": [
 				"ST"
@@ -14099,7 +14163,8 @@
 			"miscTags": [
 				"OBJ",
 				"PIR",
-				"PRM"
+				"PRM",
+				"WLT"
 			],
 			"areaTags": [
 				"ST"
@@ -14682,7 +14747,8 @@
 			],
 			"miscTags": [
 				"PS",
-				"TP"
+				"TP",
+				"WLT"
 			]
 		},
 		{
@@ -15111,7 +15177,8 @@
 					"type": "timed",
 					"duration": {
 						"type": "hour",
-						"amount": 1
+						"amount": 1,
+						"upTo": true
 					}
 				}
 			],
@@ -15200,13 +15267,13 @@
 				{
 					"type": "table",
 					"caption": "Prismatic Rays",
-					"colStyles": [
-						"col-2 text-center",
-						"col-10"
-					],
 					"colLabels": [
 						"1d8",
 						"Ray"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
 					],
 					"rows": [
 						[
@@ -15310,13 +15377,13 @@
 				{
 					"type": "table",
 					"caption": "Prismatic Layers",
-					"colStyles": [
-						"col-2 text-center",
-						"col-10"
-					],
 					"colLabels": [
 						"Order",
 						"Effects"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
 					],
 					"rows": [
 						[
@@ -15591,6 +15658,9 @@
 				"lightning",
 				"thunder"
 			],
+			"miscTags": [
+				"WLT"
+			],
 			"areaTags": [
 				"ST"
 			]
@@ -15640,6 +15710,10 @@
 			"entries": [
 				"Until the spell ends, one willing creature you touch is protected against creatures that are Aberrations, Celestials, Elementals, Fey, Fiends, or Undead. The protection grants several benefits. Creatures of those types have {@variantrule Disadvantage|XPHB} on attack rolls against the target. The target also can't be possessed by or gain the {@condition Charmed|XPHB} or {@condition Frightened|XPHB} conditions from them. If the target is already possessed, {@condition Charmed|XPHB}, or {@condition Frightened|XPHB} by such a creature, the target has {@variantrule Advantage|XPHB} on any new saving throw against the relevant effect."
 			],
+			"conditionImmune": [
+				"charmed",
+				"frightened"
+			],
 			"affectsCreatureType": [
 				"aberration",
 				"celestial",
@@ -15649,7 +15723,8 @@
 				"undead"
 			],
 			"miscTags": [
-				"ADV"
+				"ADV",
+				"WLT"
 			],
 			"areaTags": [
 				"ST"
@@ -15845,6 +15920,9 @@
 			"entries": [
 				"You forge a telepathic link among up to eight willing creatures of your choice within range, psychically linking each creature to all the others for the duration. Creatures that can't communicate in any languages aren't affected by this spell.",
 				"Until the spell ends, the targets can communicate telepathically through the bond whether or not they share a language. The communication is possible over any distance, though it can't extend to other planes of existence."
+			],
+			"miscTags": [
+				"WLT"
 			],
 			"areaTags": [
 				"MT"
@@ -16103,13 +16181,13 @@
 				"You touch a dead Humanoid or a piece of one. If the creature has been dead no longer than 10 days, the spell forms a new body for it and calls the soul to enter that body. Roll {@dice 1d10} and consult the table below to determine the body's species, or the DM chooses another playable species.",
 				{
 					"type": "table",
-					"colStyles": [
-						"col-2 text-center",
-						"col-10"
-					],
 					"colLabels": [
 						"1d10",
 						"Species"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
 					],
 					"rows": [
 						[
@@ -16239,6 +16317,9 @@
 			],
 			"entries": [
 				"You touch a willing creature and choose a damage type: Acid, Bludgeoning, Cold, Fire, Lightning, Necrotic, Piercing, Poison, Radiant, Slashing, or Thunder. When the creature takes damage of the chosen type before the spell ends, the creature reduces the total damage taken by {@dice 1d4}. A creature can benefit from this spell only once per turn."
+			],
+			"miscTags": [
+				"WLT"
 			],
 			"areaTags": [
 				"ST"
@@ -16648,13 +16729,13 @@
 				"You can see and hear a creature you choose that is on the same plane of existence as you. The target makes a Wisdom saving throw, which is modified (see the tables below) by how well you know the target and the sort of physical connection you have to it. The target doesn't know what it is making the save against, only that it feels uneasy.",
 				{
 					"type": "table",
-					"colStyles": [
-						"col-10",
-						"col-2 text-center"
-					],
 					"colLabels": [
 						"Your Knowledge of the Target Is...",
 						"Save Modifier"
+					],
+					"colStyles": [
+						"col-10",
+						"col-2 text-center"
 					],
 					"rows": [
 						[
@@ -16673,13 +16754,13 @@
 				},
 				{
 					"type": "table",
-					"colStyles": [
-						"col-10",
-						"col-2 text-center"
-					],
 					"colLabels": [
 						"You Have the Target's...",
 						"Save Modifier"
+					],
+					"colStyles": [
+						"col-10",
+						"col-2 text-center"
 					],
 					"rows": [
 						[
@@ -16941,7 +17022,8 @@
 				"unconscious"
 			],
 			"miscTags": [
-				"OBJ"
+				"OBJ",
+				"WLT"
 			],
 			"areaTags": [
 				"ST"
@@ -17182,7 +17264,7 @@
 				}
 			],
 			"entries": [
-				"A Club or Quarterstaff you are holding is imbued with nature's power. For the duration, you can use your spellcasting ability instead of Strength for the attack and damage rolls of melee attacks using that weapon, and the weapon's damage die becomes a {@dice d8}. If the attack deals damage, it can be Force damage or the weapon's normal damage type (your choice).",
+				"A Club or Quarterstaff you are holding is imbued with nature's power. For the duration, you can use your spellcasting ability instead of Strength for the attack and damage rolls of melee attacks using that weapon, and the weapon's damage die becomes a {@damage d8}. If the attack deals damage, it can be Force damage or the weapon's normal damage type (your choice).",
 				"The spell ends early if you cast it again or if you let go of the weapon."
 			],
 			"entriesHigherLevel": [
@@ -17681,7 +17763,7 @@
 			],
 			"entries": [
 				"You cast sorcerous energy at one creature or object within range. Make a ranged spell attack against the target. On a hit, the target takes {@damage 1d8} damage of a type you choose: Acid, Cold, Fire, Lightning, Poison, Psychic, or Thunder.",
-				"If you roll an 8 on a {@dice d8} for this spell, you can roll another {@dice d8}, and add it to the damage. When you cast this spell, the maximum number of these d8s you can add to the spell's damage equals your spellcasting ability modifier."
+				"If you roll an 8 on a {@damage d8} for this spell, you can roll another {@damage d8}, and add it to the damage. When you cast this spell, the maximum number of these d8s you can add to the spell's damage equals your spellcasting ability modifier."
 			],
 			"entriesHigherLevel": [
 				{
@@ -17978,7 +18060,8 @@
 				}
 			],
 			"miscTags": [
-				"SCT"
+				"SCT",
+				"WLT"
 			]
 		},
 		{
@@ -18470,6 +18553,9 @@
 				"bludgeoning",
 				"piercing",
 				"slashing"
+			],
+			"miscTags": [
+				"WLT"
 			],
 			"areaTags": [
 				"ST"
@@ -19481,7 +19567,7 @@
 			],
 			"entries": [
 				"You conjure a claw-footed cauldron filled with bubbling liquid. The cauldron appears in an unoccupied space on the ground within 5 feet of you and lasts for the duration. The cauldron can't be moved and disappears when the spell ends, along with the bubbling liquid inside it.",
-				"The liquid in the cauldron duplicates the properties of a Common or an Uncommon potion of your choice (such as a {@item Potion of Healing|XDMG}). As a {@variantrule Bonus Action|XPHB}, you or an ally can reach into the cauldron and withdraw one potion of that kind. The potion is contained in a vial that disappears when the potion is consumed. The cauldron can produce a number of these potions equal to your spellcasting ability modifier (minimum 1). When the last of these potions is withdrawn from the cauldron, the cauldron disappears, and the spell ends.",
+				"The liquid in the cauldron duplicates the properties of a {@filter Common or an Uncommon potion|items|type=potion|rarity=common;uncommon} of your choice (such as a {@item Potion of Healing|XDMG}). As a {@variantrule Bonus Action|XPHB}, you or an ally can reach into the cauldron and withdraw one potion of that kind. The potion is contained in a vial that disappears when the potion is consumed. The cauldron can produce a number of these potions equal to your spellcasting ability modifier (minimum 1). When the last of these potions is withdrawn from the cauldron, the cauldron disappears, and the spell ends.",
 				"Potions obtained from the cauldron that aren't consumed disappear when you cast this spell again."
 			],
 			"miscTags": [
@@ -19660,6 +19746,9 @@
 				"You create a telepathic link between yourself and a willing creature with which you are familiar. The creature can be anywhere on the same plane of existence as you. The spell ends if you or the target are no longer on the same plane.",
 				"Until the spell ends, you and the target can instantly share words, images, sounds, and other sensory messages with each other through the link, and the target recognizes you as the creature it is communicating with. The spell enables a creature to understand the meaning of your words and any sensory messages you send to it."
 			],
+			"miscTags": [
+				"WLT"
+			],
 			"areaTags": [
 				"ST"
 			]
@@ -19699,19 +19788,19 @@
 				{
 					"type": "table",
 					"caption": "Teleportation Outcome",
-					"colStyles": [
-						"col-4",
-						"col-2 text-center",
-						"col-2 text-center",
-						"col-2 text-center",
-						"col-2 text-center"
-					],
 					"colLabels": [
 						"Familiarity",
 						"Mishap",
 						"Similar Area",
 						"Off Target",
 						"On Target"
+					],
+					"colStyles": [
+						"col-4",
+						"col-2 text-center",
+						"col-2 text-center",
+						"col-2 text-center",
+						"col-2 text-center"
 					],
 					"rows": [
 						[
@@ -19812,7 +19901,8 @@
 				"OBJ",
 				"RO",
 				"SGT",
-				"TP"
+				"TP",
+				"WLT"
 			],
 			"areaTags": [
 				"MT"
@@ -19951,7 +20041,8 @@
 					"type": "timed",
 					"duration": {
 						"type": "minute",
-						"amount": 1
+						"amount": 1,
+						"upTo": true
 					}
 				}
 			],
@@ -20642,6 +20733,9 @@
 			],
 			"entries": [
 				"For the duration, the willing creature you touch has {@sense Truesight|XPHB} with a range of 120 feet."
+			],
+			"miscTags": [
+				"WLT"
 			]
 		},
 		{
@@ -21100,6 +21194,21 @@
 				"An {@condition Invisible|XPHB} wall of force springs into existence at a point you choose within range. The wall appears in any orientation you choose, as a horizontal or vertical barrier or at an angle. It can be free floating or resting on a solid surface. You can form it into a hemispherical dome or a globe with a radius of up to 10 feet, or you can shape a flat surface made up of ten 10-foot-by-10-foot panels. Each panel must be contiguous with another panel. In any form, the wall is 1/4 inch thick and lasts for the duration. If the wall cuts through a creature's space when it appears, the creature is pushed to one side of the wall (you choose which side).",
 				"Nothing can physically pass through the wall. It is immune to all damage and can't be dispelled by {@spell Dispel Magic|XPHB}. A {@spell Disintegrate|XPHB} spell destroys the wall instantly, however. The wall also extends into the Ethereal Plane and blocks ethereal travel through the wall."
 			],
+			"damageImmune": [
+				"acid",
+				"bludgeoning",
+				"cold",
+				"fire",
+				"force",
+				"lightning",
+				"necrotic",
+				"piercing",
+				"poison",
+				"psychic",
+				"radiant",
+				"slashing",
+				"thunder"
+			],
 			"areaTags": [
 				"W"
 			]
@@ -21155,6 +21264,14 @@
 					]
 				}
 			],
+			"damageImmune": [
+				"cold",
+				"poison",
+				"psychic"
+			],
+			"damageVulnerable": [
+				"fire"
+			],
 			"damageInflict": [
 				"cold"
 			],
@@ -21209,6 +21326,10 @@
 				"If you create a span greater than 20 feet in length, you must halve the size of each panel to create supports. You can crudely shape the wall to create battlements and the like.",
 				"The wall is an object made of stone that can be damaged and thus breached. Each panel has AC 15 and 30 {@variantrule Hit Points|XPHB} per inch of thickness, and it has {@variantrule Immunity|XPHB} to Poison and Psychic damage. Reducing a panel to 0 {@variantrule Hit Points|XPHB} destroys it and might cause connected panels to collapse at the DM's discretion.",
 				"If you maintain your {@status Concentration|XPHB} on this spell for its full duration, the wall becomes permanent and can't be dispelled. Otherwise, the wall disappears when the spell ends."
+			],
+			"damageImmune": [
+				"poison",
+				"psychic"
 			],
 			"savingThrow": [
 				"dexterity"
@@ -21323,8 +21444,24 @@
 				"You touch another creature that is willing and create a mystic connection between you and the target until the spell ends. While the target is within 60 feet of you, it gains a +1 bonus to AC and saving throws, and it has {@variantrule Resistance|XPHB} to all damage. Also, each time it takes damage, you take the same amount of damage.",
 				"The spell ends if you drop to 0 {@variantrule Hit Points|XPHB} or if you and the target become separated by more than 60 feet. It also ends if the spell is cast again on either of the connected creatures."
 			],
+			"damageResist": [
+				"acid",
+				"bludgeoning",
+				"cold",
+				"fire",
+				"force",
+				"lightning",
+				"necrotic",
+				"piercing",
+				"poison",
+				"psychic",
+				"radiant",
+				"slashing",
+				"thunder"
+			],
 			"miscTags": [
-				"MAC"
+				"MAC",
+				"WLT"
 			],
 			"areaTags": [
 				"ST"
@@ -21370,6 +21507,9 @@
 			},
 			"entries": [
 				"This spell grants up to ten willing creatures of your choice within range the ability to breathe underwater until the spell ends. Affected creatures also retain their normal mode of respiration."
+			],
+			"miscTags": [
+				"WLT"
 			],
 			"areaTags": [
 				"MT"
@@ -21417,6 +21557,9 @@
 			"entries": [
 				"This spell grants the ability to move across any liquid surface\u2014such as water, acid, mud, snow, quicksand, or lava\u2014as if it were harmless solid ground (creatures crossing molten lava can still take damage from the heat). Up to ten willing creatures of your choice within range gain this ability for the duration.",
 				"An affected target must take a {@variantrule Bonus Action|XPHB} to pass from the liquid's surface into the liquid itself and vice versa, but if the target falls into the liquid, the target passes through the surface into the liquid below."
+			],
+			"miscTags": [
+				"WLT"
 			],
 			"areaTags": [
 				"MT"
@@ -21580,8 +21723,19 @@
 				"You and up to ten willing creatures of your choice within range assume gaseous forms for the duration, appearing as wisps of cloud. While in this cloud form, a target has a {@variantrule Fly Speed|XPHB} of 300 feet and can hover; it has {@variantrule Immunity|XPHB} to the {@condition Prone|XPHB} condition; and it has {@variantrule Resistance|XPHB} to Bludgeoning, Piercing, and Slashing damage. The only actions a target can take in this form are the {@action Dash|XPHB} action or a {@action Magic|XPHB} action to begin reverting to its normal form. Reverting takes 1 minute, during which the target has the {@condition Stunned|XPHB} condition. Until the spell ends, the target can revert to cloud form, which also requires a {@action Magic|XPHB} action followed by a 1-minute transformation.",
 				"If a target is in cloud form and flying when the effect ends, the target descends 60 feet per round for 1 minute until it lands, which it does safely. If it can't land after 1 minute, it falls the remaining distance."
 			],
+			"damageResist": [
+				"bludgeoning",
+				"piercing",
+				"slashing"
+			],
+			"conditionImmune": [
+				"prone"
+			],
 			"conditionInflict": [
 				"stunned"
+			],
+			"miscTags": [
+				"WLT"
 			],
 			"areaTags": [
 				"MT"
@@ -21916,7 +22070,8 @@
 			],
 			"miscTags": [
 				"PS",
-				"TP"
+				"TP",
+				"WLT"
 			]
 		},
 		{

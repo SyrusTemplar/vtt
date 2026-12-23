@@ -47,9 +47,9 @@
 				"/\"url\": \".+\"/",
 				"/\"replace\": \".+\"/",
 				"/\"foundryId\": \".+\"/",
+				"/\\[\\[(?:lookup|\\/save)\\s+[^\\]]*\\]\\]/g",
 				"/\"race\": \".+\"/",
 				"/\"background\": \".+\"/",
-				"/\"enchantmentRiderParent\": \".+\"/",
 				"/\"source\": \".+\"/",
 				"/\"condition\": \".+\"/"
 			]

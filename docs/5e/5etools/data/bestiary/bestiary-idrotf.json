@@ -1818,6 +1818,12 @@
 					}
 				}
 			},
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
 			"hp": {
 				"average": 49,
 				"formula": "9d8 + 9"
@@ -3828,6 +3834,8 @@
 				"G"
 			],
 			"skill": {
+				"athletics": "+10",
+				"intimidation": "+5",
 				"survival": "+5"
 			},
 			"languages": [
@@ -4265,7 +4273,6 @@
 					]
 				}
 			],
-			"tokenCustom": true,
 			"attachedItems": [
 				"javelin|phb"
 			],
@@ -4560,13 +4567,16 @@
 				"L",
 				"E"
 			],
+			"languages": [
+				"Common",
+				"Infernal"
+			],
 			"senseTags": [
 				"D"
 			],
 			"languageTags": [
 				"C",
-				"I",
-				"X"
+				"I"
 			],
 			"damageTagsSpell": [
 				"F",
@@ -4682,6 +4692,7 @@
 				"Common",
 				"Infernal"
 			],
+			"tokenCredit": "Anon",
 			"tokenCustom": true,
 			"languageTags": [
 				"C",

@@ -1,6 +1,6 @@
 {
 	"_meta": {
-		"referenceSources": {
+		"otherSources": {
 			"monster": {
 				"XMM": "AU"
 			}
@@ -15,6 +15,7 @@
 				"AUD"
 			],
 			"size": [
+				"S",
 				"M"
 			],
 			"type": {
@@ -45,6 +46,11 @@
 			"int": 20,
 			"wis": 15,
 			"cha": 16,
+			"save": {
+				"con": "+6",
+				"int": "+10",
+				"wis": "+7"
+			},
 			"skill": {
 				"arcana": "+15",
 				"history": "+10",
@@ -55,7 +61,13 @@
 				"psychic"
 			],
 			"conditionImmune": [
-				"charmed"
+				{
+					"conditionImmune": [
+						"charmed"
+					],
+					"note": "(with {@spell Mind Blank|XPHB})",
+					"cond": true
+				}
 			],
 			"languages": [
 				"Common plus five other languages"
@@ -244,12 +256,21 @@
 			"int": 21,
 			"wis": 14,
 			"cha": 16,
+			"save": {
+				"dex": "+9",
+				"con": "+9",
+				"int": "+11",
+				"wis": "+8"
+			},
 			"skill": {
 				"arcana": "+17",
 				"history": "+11",
 				"insight": "+8",
 				"perception": "+8"
 			},
+			"senses": [
+				"Truesight 120 ft."
+			],
 			"passive": 18,
 			"resist": [
 				"lightning",
@@ -261,6 +282,7 @@
 			],
 			"conditionImmune": [
 				"charmed",
+				"exhaustion",
 				"frightened",
 				"paralyzed",
 				"poisoned"
@@ -288,6 +310,16 @@
 						"{@spell Mage Hand|XPHB}",
 						"{@spell Prestidigitation|XPHB}"
 					],
+					"daily": {
+						"2e": [
+							"{@spell Dimension Door|XPHB}",
+							"{@spell Scrying|XPHB}"
+						],
+						"1e": [
+							"{@spell Clone|XPHB}",
+							"{@spell Guards and Wards|XPHB}"
+						]
+					},
 					"ability": "int",
 					"displayAs": "action"
 				},
@@ -373,6 +405,10 @@
 					]
 				}
 			],
+			"legendaryGroup": {
+				"name": "Baelnorn",
+				"source": "AU"
+			},
 			"environment": [
 				"forest",
 				"urban"
@@ -383,6 +419,9 @@
 			"traitTags": [
 				"Legendary Resistances",
 				"Magic Resistance"
+			],
+			"senseTags": [
+				"U"
 			],
 			"actionTags": [
 				"Multiattack"
@@ -396,7 +435,8 @@
 				"R"
 			],
 			"damageTagsSpell": [
-				"L"
+				"L",
+				"O"
 			],
 			"spellcastingTags": [
 				"O"
@@ -468,6 +508,9 @@
 			"int": 8,
 			"wis": 13,
 			"cha": 10,
+			"senses": [
+				"Darkvision 60 ft."
+			],
 			"passive": 11,
 			"conditionImmune": [
 				"charmed",
@@ -649,6 +692,7 @@
 				"AUD"
 			],
 			"size": [
+				"S",
 				"M"
 			],
 			"type": {
@@ -679,6 +723,11 @@
 			"int": 20,
 			"wis": 15,
 			"cha": 16,
+			"save": {
+				"con": "+6",
+				"int": "+10",
+				"wis": "+7"
+			},
 			"skill": {
 				"arcana": "+15",
 				"history": "+10",
@@ -813,6 +862,9 @@
 			"name": "Darkenbeast",
 			"source": "AU",
 			"page": 142,
+			"referenceSources": [
+				"RWG"
+			],
 			"size": [
 				"M"
 			],
@@ -841,10 +893,16 @@
 			"int": 5,
 			"wis": 10,
 			"cha": 13,
+			"save": {
+				"str": "+5"
+			},
 			"skill": {
 				"perception": "+2",
 				"stealth": "+4"
 			},
+			"senses": [
+				"Darkvision 60 ft."
+			],
 			"passive": 12,
 			"conditionImmune": [
 				"frightened"
@@ -893,6 +951,9 @@
 			],
 			"traitTags": [
 				"Sunlight Sensitivity"
+			],
+			"senseTags": [
+				"D"
 			],
 			"actionTags": [
 				"Multiattack"
@@ -1130,6 +1191,7 @@
 				"AUD"
 			],
 			"size": [
+				"S",
 				"M"
 			],
 			"type": {
@@ -1160,6 +1222,11 @@
 			"int": 20,
 			"wis": 15,
 			"cha": 16,
+			"save": {
+				"con": "+6",
+				"int": "+10",
+				"wis": "+7"
+			},
 			"skill": {
 				"arcana": "+15",
 				"history": "+10",
@@ -1167,6 +1234,9 @@
 				"investigation": "+10",
 				"perception": "+7"
 			},
+			"senses": [
+				"Truesight 60 ft."
+			],
 			"passive": 17,
 			"languages": [
 				"all"
@@ -1254,6 +1324,9 @@
 			"traitTags": [
 				"Magic Resistance"
 			],
+			"senseTags": [
+				"U"
+			],
 			"actionTags": [
 				"Multiattack"
 			],
@@ -1289,6 +1362,7 @@
 				"AUD"
 			],
 			"size": [
+				"S",
 				"M"
 			],
 			"type": {
@@ -1319,6 +1393,11 @@
 			"int": 20,
 			"wis": 15,
 			"cha": 16,
+			"save": {
+				"con": "+6",
+				"int": "+10",
+				"wis": "+7"
+			},
 			"skill": {
 				"arcana": "+15",
 				"history": "+10",
@@ -1483,6 +1562,7 @@
 			"source": "AU",
 			"page": 138,
 			"size": [
+				"S",
 				"M"
 			],
 			"type": {
@@ -1514,6 +1594,11 @@
 			"int": 20,
 			"wis": 15,
 			"cha": 16,
+			"save": {
+				"con": "+6",
+				"int": "+10",
+				"wis": "+7"
+			},
 			"skill": {
 				"arcana": "+15",
 				"history": "+10",
@@ -1681,11 +1766,17 @@
 			"int": 7,
 			"wis": 10,
 			"cha": 8,
+			"save": {
+				"con": "+4"
+			},
 			"skill": {
 				"perception": "+2",
 				"stealth": "+4",
 				"survival": "+2"
 			},
+			"senses": [
+				"Darkvision 120 ft."
+			],
 			"passive": 12,
 			"resist": [
 				"poison"
@@ -1725,6 +1816,9 @@
 			],
 			"treasure": [
 				"armaments"
+			],
+			"senseTags": [
+				"SD"
 			],
 			"languageTags": [
 				"C"
@@ -1777,11 +1871,18 @@
 			"int": 10,
 			"wis": 13,
 			"cha": 8,
+			"save": {
+				"dex": "+5",
+				"con": "+4"
+			},
 			"skill": {
 				"perception": "+3",
 				"stealth": "+7",
 				"survival": "+3"
 			},
+			"senses": [
+				"Darkvision 120 ft."
+			],
 			"passive": 13,
 			"resist": [
 				"poison"
@@ -1831,6 +1932,9 @@
 			"treasure": [
 				"armaments"
 			],
+			"senseTags": [
+				"SD"
+			],
 			"actionTags": [
 				"Multiattack"
 			],
@@ -1859,6 +1963,9 @@
 			"name": "Groundling Stalker",
 			"source": "AU",
 			"page": 144,
+			"referenceSources": [
+				"RWG"
+			],
 			"size": [
 				"M"
 			],
@@ -1887,11 +1994,18 @@
 			"int": 8,
 			"wis": 12,
 			"cha": 8,
+			"save": {
+				"dex": "+5",
+				"con": "+4"
+			},
 			"skill": {
 				"perception": "+3",
 				"stealth": "+5",
 				"survival": "+3"
 			},
+			"senses": [
+				"Darkvision 120 ft."
+			],
 			"passive": 13,
 			"resist": [
 				"poison"
@@ -1932,6 +2046,9 @@
 			"treasure": [
 				"armaments"
 			],
+			"senseTags": [
+				"SD"
+			],
 			"languageTags": [
 				"C"
 			],
@@ -1959,6 +2076,7 @@
 				"AUD"
 			],
 			"size": [
+				"S",
 				"M"
 			],
 			"type": {
@@ -1989,6 +2107,11 @@
 			"int": 20,
 			"wis": 15,
 			"cha": 16,
+			"save": {
+				"con": "+6",
+				"int": "+10",
+				"wis": "+7"
+			},
 			"skill": {
 				"arcana": "+15",
 				"deception": "+8",
@@ -2157,7 +2280,11 @@
 			},
 			"speed": {
 				"walk": 25,
-				"fly": 25
+				"fly": {
+					"number": 25,
+					"condition": "(hover)"
+				},
+				"canHover": true
 			},
 			"str": 10,
 			"dex": 15,
@@ -2165,6 +2292,9 @@
 			"int": 3,
 			"wis": 11,
 			"cha": 6,
+			"senses": [
+				"Blindsight 60 ft."
+			],
 			"passive": 10,
 			"immune": [
 				"cold"
@@ -2173,6 +2303,7 @@
 				"blinded",
 				"charmed",
 				"deafened",
+				"exhaustion",
 				"frightened",
 				"grappled",
 				"poisoned",
@@ -2223,6 +2354,9 @@
 				"Amorphous",
 				"Magic Resistance"
 			],
+			"senseTags": [
+				"B"
+			],
 			"actionTags": [
 				"Multiattack"
 			],
@@ -2243,6 +2377,9 @@
 			"name": "Living Thunderwave",
 			"source": "AU",
 			"page": 146,
+			"referenceSources": [
+				"RWG"
+			],
 			"size": [
 				"M"
 			],
@@ -2259,7 +2396,11 @@
 			},
 			"speed": {
 				"walk": 25,
-				"fly": 25
+				"fly": {
+					"number": 25,
+					"condition": "(hover)"
+				},
+				"canHover": true
 			},
 			"str": 10,
 			"dex": 13,
@@ -2267,6 +2408,9 @@
 			"int": 3,
 			"wis": 6,
 			"cha": 6,
+			"senses": [
+				"Blindsight 60 ft."
+			],
 			"passive": 8,
 			"immune": [
 				"thunder"
@@ -2275,6 +2419,7 @@
 				"blinded",
 				"charmed",
 				"deafened",
+				"exhaustion",
 				"frightened",
 				"grappled",
 				"poisoned",
@@ -2317,6 +2462,9 @@
 				"Amorphous",
 				"Magic Resistance"
 			],
+			"senseTags": [
+				"B"
+			],
 			"damageTags": [
 				"T"
 			],
@@ -2334,6 +2482,9 @@
 			"name": "Living Vitriolic Sphere",
 			"source": "AU",
 			"page": 146,
+			"referenceSources": [
+				"RWG"
+			],
 			"size": [
 				"L"
 			],
@@ -2350,7 +2501,11 @@
 			},
 			"speed": {
 				"walk": 25,
-				"fly": 25
+				"fly": {
+					"number": 25,
+					"condition": "(hover)"
+				},
+				"canHover": true
 			},
 			"str": 10,
 			"dex": 15,
@@ -2358,6 +2513,9 @@
 			"int": 3,
 			"wis": 10,
 			"cha": 6,
+			"senses": [
+				"Blindsight 60 ft."
+			],
 			"passive": 10,
 			"immune": [
 				"acid"
@@ -2366,6 +2524,7 @@
 				"blinded",
 				"charmed",
 				"deafened",
+				"exhaustion",
 				"frightened",
 				"grappled",
 				"poisoned",
@@ -2416,6 +2575,9 @@
 				"Amorphous",
 				"Magic Resistance"
 			],
+			"senseTags": [
+				"B"
+			],
 			"actionTags": [
 				"Multiattack"
 			],
@@ -2438,6 +2600,7 @@
 			"source": "AU",
 			"page": 139,
 			"size": [
+				"S",
 				"M"
 			],
 			"type": {
@@ -2468,6 +2631,11 @@
 			"int": 20,
 			"wis": 15,
 			"cha": 16,
+			"save": {
+				"con": "+6",
+				"int": "+10",
+				"wis": "+7"
+			},
 			"skill": {
 				"arcana": "+15",
 				"history": "+10",
@@ -2848,7 +3016,11 @@
 			"name": "Spellguard",
 			"source": "AU",
 			"page": 147,
+			"referenceSources": [
+				"RWG"
+			],
 			"size": [
+				"S",
 				"M"
 			],
 			"type": "humanoid",
@@ -2875,6 +3047,10 @@
 			"int": 12,
 			"wis": 13,
 			"cha": 10,
+			"save": {
+				"con": "+6",
+				"wis": "+4"
+			},
 			"skill": {
 				"arcana": "+4",
 				"athletics": "+7",
@@ -2978,7 +3154,11 @@
 			},
 			"speed": {
 				"walk": 40,
-				"fly": 60
+				"fly": {
+					"number": 60,
+					"condition": "(hover)"
+				},
+				"canHover": true
 			},
 			"initiative": {
 				"proficiency": 1
@@ -2989,17 +3169,27 @@
 			"int": 25,
 			"wis": 22,
 			"cha": 19,
+			"save": {
+				"dex": "+10",
+				"con": "+11",
+				"int": "+13",
+				"wis": "+12"
+			},
 			"skill": {
 				"arcana": "+19",
 				"insight": "+12",
 				"perception": "+12"
 			},
+			"senses": [
+				"Truesight 120 ft."
+			],
 			"passive": 22,
 			"immune": [
 				"poison"
 			],
 			"conditionImmune": [
 				"charmed",
+				"exhaustion",
 				"frightened",
 				"grappled",
 				"paralyzed",
@@ -3008,7 +3198,8 @@
 				"restrained"
 			],
 			"languages": [
-				"all; telepathy 120 ft."
+				"all",
+				"telepathy 120 ft."
 			],
 			"cr": "19",
 			"spellcasting": [
@@ -3113,6 +3304,9 @@
 				"Legendary Resistances",
 				"Magic Resistance"
 			],
+			"senseTags": [
+				"U"
+			],
 			"actionTags": [
 				"Multiattack"
 			],
@@ -3164,6 +3358,7 @@
 				"AUD"
 			],
 			"size": [
+				"S",
 				"M"
 			],
 			"type": {
@@ -3195,11 +3390,19 @@
 			"int": 20,
 			"wis": 15,
 			"cha": 16,
+			"save": {
+				"con": "+6",
+				"int": "+10",
+				"wis": "+7"
+			},
 			"skill": {
 				"arcana": "+15",
 				"history": "+10",
 				"perception": "+7"
 			},
+			"senses": [
+				"Darkvision 60 ft."
+			],
 			"passive": 17,
 			"languages": [
 				"Common plus five other languages"
@@ -3303,6 +3506,9 @@
 			"traitTags": [
 				"Magic Resistance"
 			],
+			"senseTags": [
+				"D"
+			],
 			"actionTags": [
 				"Multiattack"
 			],
@@ -3366,12 +3572,19 @@
 			"int": 17,
 			"wis": 14,
 			"cha": 21,
+			"save": {
+				"con": "+9",
+				"wis": "+8"
+			},
 			"skill": {
 				"arcana": "+9",
 				"deception": "+11",
 				"intimidation": "+11",
 				"perception": "+8"
 			},
+			"senses": [
+				"Darkvision 120 ft. (unimpeded by magical {@variantrule Darkness|XPHB})"
+			],
 			"passive": 18,
 			"resist": [
 				"cold",
@@ -3520,9 +3733,16 @@
 					]
 				}
 			],
+			"legendaryGroup": {
+				"name": "Venger",
+				"source": "AU"
+			},
 			"traitTags": [
 				"Legendary Resistances",
 				"Magic Resistance"
+			],
+			"senseTags": [
+				"SD"
 			],
 			"actionTags": [
 				"Multiattack"
@@ -3578,6 +3798,7 @@
 		{
 			"name": "Vestige Companion",
 			"source": "AU",
+			"page": 14,
 			"summonedByClass": "Warlock|XPHB",
 			"size": [
 				"S"
@@ -3616,6 +3837,9 @@
 			"int": 15,
 			"wis": 15,
 			"cha": 16,
+			"senses": [
+				"darkvision 60 ft."
+			],
 			"passive": 12,
 			"resist": [
 				{
@@ -3693,6 +3917,9 @@
 						}
 					]
 				}
+			],
+			"senseTags": [
+				"SD"
 			],
 			"damageTags": [
 				"F",

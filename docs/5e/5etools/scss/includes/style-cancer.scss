@@ -1,7 +1,7 @@
 @use "sass:color";
 
 @use "../vars/vars";
-@use "../vars/vars-night";
+@use "../vars/vars--night";
 
 @layer vetools {
 	.cancer__ {
@@ -58,11 +58,11 @@
 		}
 
 		&wrp-sidebar-lhs {
-			left: calc((50vw - (1170px / 2)) - 300px);
+			left: calc((50dvw - (1170px / 2)) - 300px);
 		}
 
 		&wrp-sidebar-rhs {
-			right: calc((50vw - (1170px / 2)) - 300px);
+			right: calc((50dvw - (1170px / 2)) - 300px);
 		}
 
 		&sidebar-inner {

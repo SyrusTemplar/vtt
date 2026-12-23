@@ -245,7 +245,7 @@ export class List {
 					.map(({help}) => help),
 			];
 
-			if (helpText.length) this._iptSearch.vee.tooltip(helpText.join(" "));
+			if (helpText.length) this._iptSearch.vee.tooltip(helpText.join("\n"));
 			// endregion
 		}
 
@@ -299,7 +299,7 @@ export class List {
 			this.addField("s");
 			this.setRef("id");
 		});
-		SearchUtil.removeStemmer(this._fuzzySearch);
+		SearchUtil.initSearchIndex(this._fuzzySearch);
 	}
 
 	update ({isForce = false} = {}) {

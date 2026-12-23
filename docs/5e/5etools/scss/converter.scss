@@ -1,5 +1,5 @@
 @use "vars/vars";
-@use "vars/vars-night";
+@use "vars/vars--night";
 
 @layer vetools {
 	.conv__ {
@@ -24,15 +24,15 @@
 	.ve-night-mode {
 		.conv__ {
 			&disp-message {
-				background-color: vars-night.$rgb-bg--alt-night;
-				border-color: vars-night.$rgb-border-grey--night;
+				background-color: vars--night.$rgb-bg--alt-night;
+				border-color: vars--night.$rgb-border-grey--night;
 			}
 		}
 	}
 
 	@media screen and (width <= #{vars.$width-screen-md}) {
 		.ace_editor {
-			height: 40vh !important;
+			height: 40dvh !important;
 		}
 	}
 }

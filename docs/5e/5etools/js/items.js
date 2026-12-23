@@ -236,13 +236,11 @@ class ItemsPage extends ListPage {
 			pageFilter: new PageFilterItems(),
 
 			dataProps: ["item"],
-			isLazyLoadingItems: true,
 
 			bookViewOptions: {
 				nameSingular: "item",
 				namePlural: "items",
 				pageTitle: "Items Book View",
-				propMarkdown: "item",
 				isSublistItemsCountable: true,
 			},
 

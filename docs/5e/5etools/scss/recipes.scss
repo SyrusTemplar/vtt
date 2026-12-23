@@ -1,5 +1,5 @@
 @use "vars/vars";
-@use "vars/vars-night";
+@use "vars/vars--night";
 
 @layer vetools {
 	.recipes {
@@ -10,7 +10,7 @@
 				}
 
 				.ve-rd__image {
-					max-height: 50vh;
+					max-height: 50dvh;
 				}
 			}
 
@@ -23,7 +23,7 @@
 	.ve-night-mode .recipes {
 		&__ {
 			&tbl-recipes {
-				border-left: 1px solid vars-night.$rgb-border-grey--trans-night;
+				border-left: 1px solid vars--night.$rgb-border-grey--trans-night;
 			}
 		}
 	}

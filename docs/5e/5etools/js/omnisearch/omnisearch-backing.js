@@ -23,7 +23,7 @@ export class OmnisearchBacking {
 			this.addField("sA");
 			this.setRef("id");
 		});
-		SearchUtil.removeStemmer(this._searchIndex);
+		SearchUtil.initSearchIndex(this._searchIndex);
 
 		const siteIndex = Omnidexer.decompressIndex(await DataUtil.loadJSON(`${Renderer.get().baseUrl}search/index.json`));
 		siteIndex.forEach(it => this._addToIndex(it));
@@ -135,7 +135,7 @@ export class OmnisearchBacking {
 
 		// Order is important; approx longest first
 		const ptCategory = [
-			...Object.keys(this._CATEGORY_COUNTS).map(it => it.toLowerCase().escapeRegexp()),
+			...Object.keys(this._CATEGORY_COUNTS).map(it => RegExp.escape(it.toLowerCase())),
 			...Object.keys(this._IN_CATEGORY_ALIAS),
 			...Object.keys(this._IN_CATEGORY_ALIAS_SHORT),
 		]
@@ -176,23 +176,29 @@ export class OmnisearchBacking {
 		}
 
 		if (!OmnisearchState.isShowBlocklisted && ExcludeUtil.getList().length) {
-			const resultsNxt = [];
-			for (const res of results) {
-				if (res.doc.c === Parser.CAT_ID_QUICKREF || res.doc.c === Parser.CAT_ID_PAGE) {
-					resultsNxt.push(res);
-					continue;
-				}
+			results = (
+				await results
+					.pSerialAwaitMap(async res => {
+						if (res.doc.c === Parser.CAT_ID_QUICKREF || res.doc.c === Parser.CAT_ID_PAGE) {
+							return res;
+						}
 
-				const bCat = Parser.pageCategoryToProp(res.doc.c);
-				if (bCat !== "item") {
-					if (!ExcludeUtil.isExcluded(res.doc.u, bCat, res.doc.s, {isNoCount: true})) resultsNxt.push(res);
-					continue;
-				}
+						const bCat = Parser.pageCategoryToProp(res.doc.c);
+						if (Renderer[bCat]?.isExcluded) {
+							const entity = await DataLoader.pCacheAndGetHash(UrlUtil.categoryToPage(res.doc.c), res.doc.u);
 
-				const item = await DataLoader.pCacheAndGetHash(UrlUtil.PG_ITEMS, res.doc.u);
-				if (!Renderer.item.isExcluded(item, {hash: res.doc.u})) resultsNxt.push(res);
-			}
-			results = resultsNxt;
+							if (entity) {
+								if (Renderer[bCat].isExcluded(entity, {hash: res.doc.u, isNoCount: true})) return null;
+								return res;
+							}
+						}
+
+						if (ExcludeUtil.isExcluded(res.doc.u, bCat, res.doc.s, {isNoCount: true})) return null;
+
+						return res;
+					})
+			)
+				.filter(Boolean);
 		}
 
 		const styleHint = VetoolsConfig.get("styleSwitcher", "style");

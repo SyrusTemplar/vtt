@@ -1,5 +1,6 @@
-v2.36.1
+v2.42.0, "Emplaced" Edition
 
-- Fixed Ability Score filters failing to apply
-- Fixed Recipes page failing to pluralize units in some cases
+- Added _Misplaced Monsters: Volume 2_ content
+- Added remaining tokens to _World of Warcraft_ bestiary content
+- Fixed blocklisting a sub-species having no effect
 - (Fixed typos/added tags)

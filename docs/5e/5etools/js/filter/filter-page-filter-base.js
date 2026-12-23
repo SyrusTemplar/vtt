@@ -9,6 +9,7 @@ export class PageFilterBase {
 		//   - "Deselect Prerelease Content Sources by Default"
 		//   - "Deselect Homebrew Sources by Default"
 		return PageFilterBase.defaultSourceSelFnStandardPartnered(val)
+			|| SourceUtil.getFilterGroup(val) === SourceUtil.FILTER_GROUP_UNIVERSES_BEYOND
 			|| SourceUtil.getFilterGroup(val) === SourceUtil.FILTER_GROUP_PRERELEASE
 			|| SourceUtil.getFilterGroup(val) === SourceUtil.FILTER_GROUP_HOMEBREW;
 	}
@@ -22,8 +23,8 @@ export class PageFilterBase {
 		return val === "Reprinted";
 	}
 
-	constructor (opts) {
-		opts = opts || {};
+	constructor (opts = null) {
+		opts ||= {};
 		this._sourceFilter = new SourceFilter(opts.sourceFilterOpts);
 		this._filterBox = null;
 		this._miscFilter = null;
@@ -68,6 +69,8 @@ export class PageFilterBase {
 	trimState () { return this._filterBox.trimState_(); }
 
 	// region Helpers
+	static _getFilterNameFromUid (uid) { return uid.split("|", 1)[0].trim().toLowerCase(); }
+
 	static _getClassFilterItem ({className, classSource, isVariantClass, definedInSource}) {
 		const nm = className.split("(")[0].trim();
 		const variantSuffix = isVariantClass ? ` [${definedInSource ? Parser.sourceJsonToAbv(definedInSource) : "Unknown"}]` : "";
@@ -117,10 +120,16 @@ export class PageFilterBase {
 					return true;
 				}
 
+				if (!ExcludeUtil.isAnyExcludes()) return true;
+
 				const unpacked = DataUtil.proxy.unpackUid(ent.__prop, it?.uid ?? it, Parser.getPropTag(ent.__prop));
 				const hash = UrlUtil.URL_TO_HASH_BUILDER[ent.__prop](unpacked);
 				return !ExcludeUtil.isExcluded(hash, ent.__prop, unpacked.source, {isNoCount: true});
 			});
+	}
+
+	static isReskin (ent) {
+		return !!ent.reskinOf?.length;
 	}
 
 	static getListAliases (ent) {
@@ -156,6 +165,7 @@ export class PageFilterBase {
 		if (this._hasSoundClip(ent)) ent._fMisc.push("Has Pronunciation Audio");
 
 		if (this.isReprinted(ent)) ent._fMisc.push("Reprinted");
+		if (this.isReskin(ent)) ent._fMisc.push("Reskin");
 
 		if (ent.tokenCustom) ent._fMisc.push("Has Custom/Unofficial Token");
 		if (ent.tokenCredit) ent._fMisc.push("Has Token Credit");

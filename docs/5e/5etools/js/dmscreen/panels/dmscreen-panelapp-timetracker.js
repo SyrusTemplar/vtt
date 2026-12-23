@@ -196,7 +196,7 @@ class TimeTrackerBase extends TimeTrackerComponent {
 			dayOfYear,
 			monthStartDay: 0, // day the current month starts on, i.e. 0-6 for a 7-day week; e.g. if the first day of the current month is a Wednesday, this will be set to 2
 			monthInfo: {...monthInfos[0]},
-			prevMonthInfo: {...monthInfos.last()},
+			prevMonthInfo: {...monthInfos.at(-1)},
 			nextMonthInfo: {...(monthInfos[1] || monthInfos[0])},
 			dayInfo: {...dayInfos[dayOfWeek]},
 			monthStartDayOfYear: 0, // day in the current year that the current month starts on, e.g. "31" for the first day of February, or "58" for the first day of March
@@ -1401,7 +1401,7 @@ class TimeTrackerRoot_Clock_Weather extends TimeTrackerComponent {
 				hashes.push(fnGetHash(({name: "Extreme Cold", source: srcHazards})));
 			}
 
-			if (this._state.temperature === TimeTrackerRoot_Clock_Weather._TEMPERATURES.last()) {
+			if (this._state.temperature === TimeTrackerRoot_Clock_Weather._TEMPERATURES.at(-1)) {
 				hashes.push(fnGetHash(({name: "Extreme Heat", source: srcHazards})));
 			}
 
@@ -1427,7 +1427,7 @@ class TimeTrackerRoot_Clock_Weather extends TimeTrackerComponent {
 						// load the first on its own, to avoid racing to fill the cache
 						const first = await DataLoader.pCacheAndGet(UrlUtil.PG_TRAPS_HAZARDS, srcHazards, hashes[0]);
 						const others = await Promise.all(hashes.slice(1).map(hash => DataLoader.pCacheAndGet(UrlUtil.PG_TRAPS_HAZARDS, srcHazards, hash)));
-						const allEntries = [first, ...others].map(it => ({type: "statblockInline", dataType: "hazard", data: MiscUtil.copy(it)}));
+						const allEntries = [first, ...others].map(it => ({type: "statblockInline", statblockType: "hazard", statblockData: MiscUtil.copy(it)}));
 						const toShow = {
 							type: "entries",
 							entries: allEntries,
@@ -2316,7 +2316,7 @@ class TimeTrackerRoot_Calendar extends TimeTrackerComponent {
 						this._parent.triggerMapUpdate("encounters");
 					});
 
-				const btnSendToFoundry = veT`<button title="Send to Foundry" class="no-print ve-btn ve-btn-default ve-btn-xs ve-mr-2"><span class="glyphicon glyphicon-send"></span></button>`
+				const btnSendToFoundry = veT`<button title="Send to Foundry" class="ve-print__hidden ve-btn ve-btn-default ve-btn-xs ve-mr-2"><span class="glyphicon glyphicon-send"></span></button>`
 					.vee.onn("click", async () => {
 						const encounterActorName = await InputUiUtil.pGetUserString({title: "Encounter Actor Name", isSkippable: true});
 
@@ -2407,8 +2407,8 @@ class TimeTrackerRoot_Calendar extends TimeTrackerComponent {
 					${btnSendToFoundry}
 					${btnSaveToFile}
 					<label class="ve-flex-v-center ${timeInputs ? "ve-mr-2" : "ve-mr-3"}">
-						<div class="ve-mr-1 ve-no-wrap">Has Time?</div>
 						${cbHasTime}
+						<div class="ve-ml-1 ve-no-wrap">Has Time?</div>
 					</label>
 					${timeInputs ? veT`<div class="ve-flex-v-center ve-mr-3">
 						${timeInputs.iptHours}
@@ -3246,8 +3246,8 @@ class TimeTrackerRoot_Settings_Event extends TimeTrackerComponent {
 				${btnShowHide}
 				${btnEdit}
 				<label class="ve-flex-v-center ${timeInputs ? "ve-mr-2" : "ve-mr-3"}">
-					<div class="ve-mr-1 ve-no-wrap">Has Time?</div>
 					${cbHasTime}
+					<div class="ve-ml-1 ve-no-wrap">Has Time?</div>
 				</label>
 				${timeInputs ? veT`<div class="ve-flex-v-center ve-mr-3">
 					${timeInputs.iptHours}

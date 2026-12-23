@@ -40,7 +40,8 @@
 				"dexterity"
 			],
 			"miscTags": [
-				"ADV"
+				"ADV",
+				"ALT"
 			],
 			"areaTags": [
 				"E"
@@ -170,7 +171,8 @@
 			],
 			"miscTags": [
 				"SCT",
-				"SGT"
+				"SGT",
+				"WLT"
 			],
 			"areaTags": [
 				"MT"
@@ -400,7 +402,8 @@
 			],
 			"miscTags": [
 				"SCT",
-				"TP"
+				"TP",
+				"WLT"
 			],
 			"areaTags": [
 				"S"
@@ -451,7 +454,7 @@
 					"type": "entries",
 					"name": "Using a Higher-Level Spell Slot",
 					"entries": [
-						"The initial damage increases by {@dice 1d8} for each spell slot level above 5."
+						"The initial damage increases by {@damage 1d8} for each spell slot level above 5."
 					]
 				}
 			],
@@ -566,7 +569,7 @@
 					"type": "entries",
 					"name": "Using a Higher-Level Spell Slot",
 					"entries": [
-						"The initial damage increases by {@dice 1d10} for each spell slot level above 4."
+						"The initial damage increases by {@damage 1d10} for each spell slot level above 4."
 					]
 				}
 			],
@@ -677,7 +680,7 @@
 					"type": "entries",
 					"name": "Using a Higher-Level Spell Slot",
 					"entries": [
-						"The damage increases by {@dice 1d6} for each spell slot level above 5."
+						"The damage increases by {@damage 1d6} for each spell slot level above 5."
 					]
 				}
 			],
@@ -895,7 +898,7 @@
 					"type": "timed",
 					"duration": {
 						"type": "minute",
-						"amount": 1
+						"amount": 10
 					},
 					"concentration": true
 				}
@@ -972,6 +975,9 @@
 				"paralyzed",
 				"petrified",
 				"poisoned"
+			],
+			"miscTags": [
+				"WLT"
 			],
 			"areaTags": [
 				"ST"
@@ -1143,7 +1149,7 @@
 					"type": "entries",
 					"name": "Using a Higher-Level Spell Slot",
 					"entries": [
-						"The damage increases by {@dice 1d10} for each spell slot level above 5."
+						"The damage increases by {@damage 1d10} for each spell slot level above 5."
 					]
 				}
 			],
@@ -1480,7 +1486,7 @@
 					"type": "entries",
 					"name": "Using a Higher-Level Spell Slot",
 					"entries": [
-						"The damage increases by {@dice 1d8} for each spell slot level above 7."
+						"The damage increases by {@damage 1d8} for each spell slot level above 7."
 					]
 				}
 			],
@@ -1734,7 +1740,7 @@
 					"type": "entries",
 					"name": "Using a Higher-Level Spell Slot",
 					"entries": [
-						"The damage increases by {@dice 1d6} for each spell slot level above 2. The number of {@variantrule Hit Point Dice|XPHB} that can be rolled and expended increases by one for each spell slot level above 2. You add your spellcasting modifier to the number of {@variantrule Hit Points|XPHB} regained by this spell only once, regardless of the number of {@variantrule Hit Point Dice|XPHB} rolled and expended."
+						"The damage increases by {@damage 1d6} for each spell slot level above 2. The number of {@variantrule Hit Point Dice|XPHB} that can be rolled and expended increases by one for each spell slot level above 2. You add your spellcasting modifier to the number of {@variantrule Hit Points|XPHB} regained by this spell only once, regardless of the number of {@variantrule Hit Point Dice|XPHB} rolled and expended."
 					]
 				}
 			],

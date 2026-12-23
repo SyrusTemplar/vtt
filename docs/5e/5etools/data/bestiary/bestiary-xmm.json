@@ -5,7 +5,8 @@
 			"source": "XMM",
 			"page": 10,
 			"referenceSources": [
-				"FRAiF"
+				"FRAiF",
+				"RWG"
 			],
 			"size": [
 				"M"
@@ -223,7 +224,8 @@
 			"referenceSources": [
 				"EFA",
 				"FRAiF",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -375,7 +377,8 @@
 			"srd52": true,
 			"basicRules2024": true,
 			"referenceSources": [
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"L"
@@ -2806,7 +2809,9 @@
 				"EFA",
 				"FFotR",
 				"FRAiF",
-				"FRHoF"
+				"FRHoF",
+				"RWG",
+				"WoW"
 			],
 			"size": [
 				"L"
@@ -2938,7 +2943,8 @@
 			"srd52": true,
 			"basicRules2024": true,
 			"referenceSources": [
-				"FRAiF"
+				"FRAiF",
+				"WoW"
 			],
 			"size": [
 				"L"
@@ -5494,10 +5500,13 @@
 			"srd52": true,
 			"basicRules2024": true,
 			"referenceSources": [
+				"DDE",
 				"EFA",
 				"FRAiF",
 				"LFL",
-				"RHW"
+				"RHW",
+				"SoS",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -5682,7 +5691,8 @@
 				"BQDD",
 				"EFA",
 				"HotB",
-				"RHW"
+				"RHW",
+				"RWG"
 			],
 			"size": [
 				"S"
@@ -6594,7 +6604,8 @@
 			"srd52": true,
 			"basicRules2024": true,
 			"referenceSources": [
-				"FRAiF"
+				"FRAiF",
+				"WoW"
 			],
 			"size": [
 				"H"
@@ -6681,8 +6692,11 @@
 				"AUD",
 				"EFA",
 				"FRAiF",
+				"ICC",
 				"NF",
-				"RHW"
+				"RHW",
+				"RWG",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -6734,7 +6748,7 @@
 					"conditionImmune": [
 						"charmed"
 					],
-					"note": "(with Mind Blank)",
+					"note": "(with {@spell Mind Blank|XPHB})",
 					"cond": true
 				}
 			],
@@ -6892,8 +6906,10 @@
 				"DrDe-TFV",
 				"EFA",
 				"FRAiF",
+				"ICC",
 				"NF",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -7068,7 +7084,8 @@
 				"EFA",
 				"FRAiF",
 				"LFL",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -7346,7 +7363,8 @@
 			"srd52": true,
 			"basicRules2024": true,
 			"referenceSources": [
-				"FRHoF"
+				"FRHoF",
+				"WoW"
 			],
 			"size": [
 				"L"
@@ -7405,7 +7423,8 @@
 			"source": "XMM",
 			"page": 25,
 			"referenceSources": [
-				"FRAiF"
+				"FRAiF",
+				"SoS"
 			],
 			"size": [
 				"M"
@@ -7981,13 +8000,15 @@
 				"ABH",
 				"AUD",
 				"BQGT",
+				"DDE",
 				"DrDe",
 				"DrDe-BD",
 				"DrDe-DotSC",
 				"EFA",
 				"FRAiF",
 				"HotB",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -8076,7 +8097,9 @@
 				"ABH",
 				"EFA",
 				"FFotR",
-				"FRAiF"
+				"FRAiF",
+				"SoS",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -9804,8 +9827,11 @@
 				"EFA",
 				"FRAiF",
 				"FRHoF",
+				"ICC",
 				"RHW",
-				"ScoEE"
+				"RWG",
+				"ScoEE",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -9887,7 +9913,8 @@
 			"page": 37,
 			"referenceSources": [
 				"AUD",
-				"FRAiF"
+				"FRAiF",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -10015,6 +10042,9 @@
 					"source": "XPHB",
 					"page": 346
 				}
+			],
+			"referenceSources": [
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -10614,6 +10644,9 @@
 			"page": 350,
 			"srd52": true,
 			"basicRules2024": true,
+			"referenceSources": [
+				"WoW"
+			],
 			"size": [
 				"S"
 			],
@@ -11671,7 +11704,8 @@
 				}
 			],
 			"referenceSources": [
-				"FRAiF"
+				"FRAiF",
+				"WoW"
 			],
 			"size": [
 				"L"
@@ -11764,7 +11798,8 @@
 			"srd52": true,
 			"basicRules2024": true,
 			"referenceSources": [
-				"FRAiF"
+				"FRAiF",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -12450,7 +12485,8 @@
 			"source": "XMM",
 			"page": 65,
 			"referenceSources": [
-				"FRAiF"
+				"FRAiF",
+				"RWG"
 			],
 			"size": [
 				"M"
@@ -12611,7 +12647,8 @@
 			],
 			"referenceSources": [
 				"FRAiF",
-				"HBTD"
+				"HBTD",
+				"WoW"
 			],
 			"size": [
 				"L"
@@ -13547,7 +13584,8 @@
 			"srd52": true,
 			"basicRules2024": true,
 			"referenceSources": [
-				"FRAiF"
+				"FRAiF",
+				"WoW"
 			],
 			"size": [
 				"L"
@@ -14490,6 +14528,7 @@
 				"ABH",
 				"AUD",
 				"BQDD",
+				"DDE",
 				"DrDe",
 				"DrDe-ACfaS",
 				"DrDe-BD",
@@ -14501,7 +14540,9 @@
 				"HotB",
 				"LFL",
 				"NF",
-				"RHW"
+				"RHW",
+				"SoS",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -15231,7 +15272,8 @@
 				"FRAiF",
 				"FRHoF",
 				"HotB",
-				"ScoEE"
+				"ScoEE",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -15319,8 +15361,11 @@
 				"DrDe-TWoO",
 				"FRAiF",
 				"FRHoF",
+				"ICC",
 				"RHW",
-				"ScoEE"
+				"ScoEE",
+				"SoS",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -15452,7 +15497,8 @@
 			"referenceSources": [
 				"AUD",
 				"FRAiF",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -16095,7 +16141,10 @@
 				"AUD",
 				"EFA",
 				"FRAiF",
-				"RHW"
+				"RHW",
+				"RWG",
+				"SoS",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -16326,6 +16375,7 @@
 				"DrDe-TWoO",
 				"FRAiF",
 				"FRHoF",
+				"ICC",
 				"RHW"
 			],
 			"size": [
@@ -16538,7 +16588,9 @@
 			"referenceSources": [
 				"AUD",
 				"FRAiF",
-				"RHW"
+				"ICC",
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -16706,6 +16758,9 @@
 			"name": "Death Slaad",
 			"source": "XMM",
 			"page": 287,
+			"referenceSources": [
+				"ICC"
+			],
 			"size": [
 				"M"
 			],
@@ -17586,7 +17641,8 @@
 			],
 			"referenceSources": [
 				"FRAiF",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"L"
@@ -17668,7 +17724,8 @@
 			"source": "XMM",
 			"page": 335,
 			"referenceSources": [
-				"FRAiF"
+				"FRAiF",
+				"WoW"
 			],
 			"size": [
 				"H"
@@ -18462,6 +18519,9 @@
 					"page": 349
 				}
 			],
+			"referenceSources": [
+				"WoW"
+			],
 			"size": [
 				"L"
 			],
@@ -18918,7 +18978,9 @@
 				"DrDe-TFV",
 				"EFA",
 				"FRAiF",
-				"RHW"
+				"RHW",
+				"SoS",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -19363,6 +19425,9 @@
 			"page": 353,
 			"srd52": true,
 			"basicRules2024": true,
+			"referenceSources": [
+				"WoW"
+			],
 			"size": [
 				"S"
 			],
@@ -19430,7 +19495,8 @@
 			"referenceSources": [
 				"DrDe",
 				"DrDe-FWtVC",
-				"FRAiF"
+				"FRAiF",
+				"WoW"
 			],
 			"size": [
 				"L"
@@ -19731,6 +19797,9 @@
 			],
 			"source": "XMM",
 			"page": 111,
+			"referenceSources": [
+				"WoW"
+			],
 			"size": [
 				"G"
 			],
@@ -19966,7 +20035,8 @@
 			"page": 87,
 			"referenceSources": [
 				"FRAiF",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -20185,7 +20255,8 @@
 				}
 			],
 			"referenceSources": [
-				"FRHoF"
+				"FRHoF",
+				"WoW"
 			],
 			"size": [
 				"L"
@@ -20259,7 +20330,8 @@
 			"source": "XMM",
 			"page": 113,
 			"referenceSources": [
-				"FRAiF"
+				"FRAiF",
+				"WoW"
 			],
 			"size": [
 				"H"
@@ -20915,7 +20987,8 @@
 			"basicRules2024": true,
 			"referenceSources": [
 				"FRAiF",
-				"NF"
+				"NF",
+				"WoW"
 			],
 			"size": [
 				"L"
@@ -21471,7 +21544,8 @@
 				"DrDe",
 				"DrDe-TFV",
 				"FRAiF",
-				"ScoEE"
+				"ScoEE",
+				"WoW"
 			],
 			"size": [
 				"L"
@@ -21877,7 +21951,8 @@
 				"DrDe",
 				"DrDe-TFV",
 				"DrDe-TWoO",
-				"FRAiF"
+				"FRAiF",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -22540,7 +22615,8 @@
 			"referenceSources": [
 				"DrDe",
 				"DrDe-SD",
-				"FRAiF"
+				"FRAiF",
+				"ICC"
 			],
 			"size": [
 				"H"
@@ -22756,7 +22832,9 @@
 				"DrDe",
 				"DrDe-DotSC",
 				"FRAiF",
-				"RHW"
+				"ICC",
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -23072,7 +23150,8 @@
 				"DrDe",
 				"DrDe-TWoO",
 				"FRAiF",
-				"RHW"
+				"RHW",
+				"SoS"
 			],
 			"size": [
 				"M"
@@ -23188,7 +23267,8 @@
 				"DrDe",
 				"DrDe-TWoO",
 				"FRAiF",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -23512,10 +23592,14 @@
 			"srd52": true,
 			"basicRules2024": true,
 			"referenceSources": [
+				"DDE",
 				"DrDe",
 				"DrDe-TWoO",
 				"FRAiF",
-				"RHW"
+				"ICC",
+				"RHW",
+				"SoS",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -23879,6 +23963,9 @@
 			"page": 355,
 			"srd52": true,
 			"basicRules2024": true,
+			"referenceSources": [
+				"WoW"
+			],
 			"size": [
 				"L"
 			],
@@ -24193,7 +24280,8 @@
 			],
 			"referenceSources": [
 				"EFA",
-				"FRAiF"
+				"FRAiF",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -24673,7 +24761,7 @@
 			"cha": 3,
 			"skill": {
 				"perception": "+2",
-				"stealth": "+4"
+				"stealth": "+3"
 			},
 			"senses": [
 				"Darkvision 30 ft."
@@ -24756,7 +24844,8 @@
 				}
 			],
 			"referenceSources": [
-				"FRAiF"
+				"FRAiF",
+				"WoW"
 			],
 			"size": [
 				"L"
@@ -24833,7 +24922,8 @@
 			"srd52": true,
 			"basicRules2024": true,
 			"referenceSources": [
-				"FRAiF"
+				"FRAiF",
+				"WoW"
 			],
 			"size": [
 				"L"
@@ -24911,6 +25001,9 @@
 			"page": 358,
 			"srd52": true,
 			"basicRules2024": true,
+			"referenceSources": [
+				"WoW"
+			],
 			"size": [
 				"L"
 			],
@@ -24992,6 +25085,9 @@
 			"page": 358,
 			"srd52": true,
 			"basicRules2024": true,
+			"referenceSources": [
+				"DDE"
+			],
 			"size": [
 				"L"
 			],
@@ -25391,6 +25487,9 @@
 					"page": 350
 				}
 			],
+			"referenceSources": [
+				"WoW"
+			],
 			"size": [
 				"L"
 			],
@@ -25466,7 +25565,8 @@
 			"referenceSources": [
 				"FRAiF",
 				"FRHoF",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"H"
@@ -25951,6 +26051,9 @@
 			"page": 361,
 			"srd52": true,
 			"basicRules2024": true,
+			"referenceSources": [
+				"RWG"
+			],
 			"size": [
 				"L"
 			],
@@ -27477,7 +27580,9 @@
 			"referenceSources": [
 				"AUD",
 				"EFA",
-				"FRAiF"
+				"FRAiF",
+				"RWG",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -27714,7 +27819,8 @@
 			"source": "XMM",
 			"page": 141,
 			"referenceSources": [
-				"FRAiF"
+				"FRAiF",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -27947,7 +28053,8 @@
 			"basicRules2024": true,
 			"referenceSources": [
 				"FRAiF",
-				"HotB"
+				"HotB",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -28044,7 +28151,8 @@
 			],
 			"referenceSources": [
 				"DrDe",
-				"DrDe-TDoN"
+				"DrDe-TDoN",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -28123,8 +28231,10 @@
 			"srd52": true,
 			"basicRules2024": true,
 			"referenceSources": [
+				"DDE",
 				"FRAiF",
-				"HotB"
+				"HotB",
+				"WoW"
 			],
 			"size": [
 				"S"
@@ -28257,6 +28367,7 @@
 			"source": "XMM",
 			"page": 143,
 			"referenceSources": [
+				"DDE",
 				"FRAiF",
 				"RHW"
 			],
@@ -28402,6 +28513,10 @@
 			"page": 142,
 			"srd52": true,
 			"basicRules2024": true,
+			"referenceSources": [
+				"DDE",
+				"WoW"
+			],
 			"size": [
 				"S"
 			],
@@ -28512,7 +28627,8 @@
 				"DrDe-BD",
 				"FRAiF",
 				"HotB",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"S"
@@ -29025,7 +29141,8 @@
 			"source": "XMM",
 			"page": 260,
 			"referenceSources": [
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"H"
@@ -30224,8 +30341,10 @@
 			"srd52": true,
 			"basicRules2024": true,
 			"referenceSources": [
+				"DDE",
 				"EFA",
-				"NF"
+				"NF",
+				"WoW"
 			],
 			"size": [
 				"L"
@@ -30384,6 +30503,7 @@
 			"basicRules2024": true,
 			"referenceSources": [
 				"AUD",
+				"DDE",
 				"DrDe",
 				"DrDe-DaS",
 				"DrDe-TFV",
@@ -30392,7 +30512,9 @@
 				"FRHoF",
 				"HotB",
 				"NF",
-				"RHW"
+				"RHW",
+				"SoS",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -30479,7 +30601,9 @@
 				"HotB",
 				"LFL",
 				"NF",
-				"RHW"
+				"RHW",
+				"RWG",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -31004,7 +31128,8 @@
 			"referenceSources": [
 				"EFA",
 				"FRAiF",
-				"RHW"
+				"RHW",
+				"SoS"
 			],
 			"size": [
 				"M"
@@ -31231,7 +31356,8 @@
 				}
 			],
 			"referenceSources": [
-				"FRHoF"
+				"FRHoF",
+				"WoW"
 			],
 			"size": [
 				"T"
@@ -31703,7 +31829,8 @@
 				"DrDe",
 				"DrDe-ACfaS",
 				"DrDe-TFV",
-				"FRAiF"
+				"FRAiF",
+				"WoW"
 			],
 			"size": [
 				"H"
@@ -31799,6 +31926,9 @@
 			"page": 169,
 			"srd52": true,
 			"basicRules2024": true,
+			"referenceSources": [
+				"WoW"
+			],
 			"size": [
 				"L"
 			],
@@ -31967,7 +32097,8 @@
 			"basicRules2024": true,
 			"referenceSources": [
 				"EFA",
-				"FRAiF"
+				"FRAiF",
+				"SoS"
 			],
 			"size": [
 				"M"
@@ -32892,6 +33023,9 @@
 			"page": 363,
 			"srd52": true,
 			"basicRules2024": true,
+			"referenceSources": [
+				"WoW"
+			],
 			"size": [
 				"M"
 			],
@@ -33437,7 +33571,8 @@
 				"FRAiF",
 				"FRHoF",
 				"RHW",
-				"ScoEE"
+				"ScoEE",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -34551,7 +34686,8 @@
 				"FRHoF",
 				"HBTD",
 				"HotB",
-				"ScoEE"
+				"ScoEE",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -35954,8 +36090,10 @@
 				"DrDe",
 				"DrDe-TWoO",
 				"FRAiF",
+				"ICC",
 				"NF",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -36672,7 +36810,8 @@
 				"LFL",
 				"NF",
 				"RHW",
-				"UtHftLH"
+				"UtHftLH",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -36849,7 +36988,10 @@
 				"AUD",
 				"EFA",
 				"FRAiF",
-				"NF"
+				"NF",
+				"RWG",
+				"SoS",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -37077,6 +37219,9 @@
 			"page": 200,
 			"srd52": true,
 			"basicRules2024": true,
+			"referenceSources": [
+				"WoW"
+			],
 			"size": [
 				"S"
 			],
@@ -37479,7 +37624,8 @@
 			"referenceSources": [
 				"DrDe",
 				"DrDe-TFV",
-				"FRAiF"
+				"FRAiF",
+				"RWG"
 			],
 			"size": [
 				"L"
@@ -37579,7 +37725,8 @@
 			"referenceSources": [
 				"DrDe",
 				"DrDe-TFV",
-				"FRAiF"
+				"FRAiF",
+				"WoW"
 			],
 			"size": [
 				"L"
@@ -37961,7 +38108,8 @@
 				"DrDe",
 				"DrDe-DaS",
 				"FRAiF",
-				"FRHoF"
+				"FRHoF",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -38803,7 +38951,8 @@
 				"DrDe",
 				"DrDe-TFV",
 				"FRAiF",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -41343,7 +41492,8 @@
 				"HotB",
 				"LFL",
 				"NF",
-				"RHW"
+				"RHW",
+				"SoS"
 			],
 			"size": [
 				"S",
@@ -42043,12 +42193,14 @@
 			"srd52": true,
 			"basicRules2024": true,
 			"referenceSources": [
+				"DDE",
 				"DrDe",
 				"DrDe-BD",
 				"EFA",
 				"FRAiF",
 				"HotB",
-				"ScoEE"
+				"ScoEE",
+				"WoW"
 			],
 			"size": [
 				"L"
@@ -42153,7 +42305,8 @@
 				"DrDe-TWoO",
 				"HBTD",
 				"HotB",
-				"RHW"
+				"RHW",
+				"SoS"
 			],
 			"size": [
 				"L"
@@ -42348,7 +42501,8 @@
 			"referenceSources": [
 				"DrDe",
 				"DrDe-TDoN",
-				"FRAiF"
+				"FRAiF",
+				"WoW"
 			],
 			"size": [
 				"L"
@@ -42821,7 +42975,8 @@
 			],
 			"referenceSources": [
 				"FRAiF",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -43357,7 +43512,8 @@
 			"referenceSources": [
 				"EFA",
 				"FRAiF",
-				"FRHoF"
+				"FRHoF",
+				"SoS"
 			],
 			"size": [
 				"M"
@@ -43464,7 +43620,8 @@
 			"basicRules2024": true,
 			"referenceSources": [
 				"FRAiF",
-				"FRHoF"
+				"FRHoF",
+				"SoS"
 			],
 			"size": [
 				"L"
@@ -43759,12 +43916,14 @@
 			"referenceSources": [
 				"ABH",
 				"AUD",
+				"DDE",
 				"DrDe",
 				"DrDe-BtS",
 				"EFA",
 				"FRAiF",
 				"RHW",
-				"ScoEE"
+				"ScoEE",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -43867,7 +44026,8 @@
 			"source": "XMM",
 			"page": 242,
 			"referenceSources": [
-				"AUD"
+				"AUD",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -45217,7 +45377,8 @@
 				"FRAiF",
 				"FRHoF",
 				"LFL",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -45374,7 +45535,8 @@
 				"DrDe",
 				"DrDe-ACfaS",
 				"DrDe-DaS",
-				"FRAiF"
+				"FRAiF",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -45502,7 +45664,8 @@
 			"page": 234,
 			"referenceSources": [
 				"FRAiF",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"H"
@@ -45613,6 +45776,9 @@
 					"source": "XPHB",
 					"page": 354
 				}
+			],
+			"referenceSources": [
+				"WoW"
 			],
 			"size": [
 				"T"
@@ -45844,7 +46010,8 @@
 			"srd52": true,
 			"basicRules2024": true,
 			"referenceSources": [
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -46144,6 +46311,9 @@
 			"name": "Quaggoth Thonot",
 			"source": "XMM",
 			"page": 251,
+			"referenceSources": [
+				"RWG"
+			],
 			"size": [
 				"M"
 			],
@@ -46446,7 +46616,9 @@
 			"referenceSources": [
 				"AUD",
 				"FRAiF",
-				"RHW"
+				"ICC",
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -46858,7 +47030,8 @@
 			],
 			"referenceSources": [
 				"DrDe",
-				"DrDe-BtS"
+				"DrDe-BtS",
+				"WoW"
 			],
 			"size": [
 				"T"
@@ -47376,7 +47549,8 @@
 			"page": 259,
 			"referenceSources": [
 				"FRAiF",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -47591,7 +47765,8 @@
 				}
 			],
 			"referenceSources": [
-				"FRHoF"
+				"FRHoF",
+				"WoW"
 			],
 			"size": [
 				"L"
@@ -48500,7 +48675,8 @@
 			"srd52": true,
 			"basicRules2024": true,
 			"referenceSources": [
-				"FRAiF"
+				"FRAiF",
+				"WoW"
 			],
 			"size": [
 				"L"
@@ -48841,7 +49017,8 @@
 			"referenceSources": [
 				"FRAiF",
 				"FRHoF",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -49076,7 +49253,8 @@
 			"referenceSources": [
 				"EFA",
 				"LFL",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -49250,12 +49428,15 @@
 			"srd52": true,
 			"basicRules2024": true,
 			"referenceSources": [
+				"DDE",
 				"DrDe",
 				"DrDe-DaS",
 				"DrDe-TDoN",
 				"FRAiF",
 				"FRHoF",
-				"HBTD"
+				"HBTD",
+				"RWG",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -49354,9 +49535,11 @@
 			"page": 270,
 			"referenceSources": [
 				"AUD",
+				"DDE",
 				"EFA",
 				"FRAiF",
-				"LFL"
+				"LFL",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -49700,7 +49883,8 @@
 				"FRAiF",
 				"FRHoF",
 				"HBTD",
-				"RHW"
+				"RHW",
+				"SoS"
 			],
 			"size": [
 				"M"
@@ -50269,7 +50453,8 @@
 				"EFA",
 				"FRAiF",
 				"FRHoF",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"L"
@@ -50603,7 +50788,8 @@
 				"FRAiF",
 				"HBTD",
 				"HotB",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -51311,7 +51497,9 @@
 				"DrDe-TWoO",
 				"FRAiF",
 				"HBTD",
-				"RHW"
+				"RHW",
+				"SoS",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -52631,9 +52819,12 @@
 				"EFA",
 				"FRAiF",
 				"FRHoF",
+				"ICC",
 				"LFL",
 				"NF",
-				"RHW"
+				"RHW",
+				"SoS",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -52740,8 +52931,10 @@
 				"AUD",
 				"EFA",
 				"FRAiF",
+				"ICC",
 				"LFL",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -53516,7 +53709,8 @@
 				"FRAiF",
 				"FRHoF",
 				"RHW",
-				"ScoEE"
+				"ScoEE",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -54410,7 +54604,8 @@
 			"srd52": true,
 			"basicRules2024": true,
 			"referenceSources": [
-				"FRAiF"
+				"FRAiF",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -54606,7 +54801,8 @@
 			"source": "XMM",
 			"page": 299,
 			"referenceSources": [
-				"FRAiF"
+				"FRAiF",
+				"SoS"
 			],
 			"size": [
 				"M"
@@ -55235,6 +55431,9 @@
 					"page": 358
 				}
 			],
+			"referenceSources": [
+				"WoW"
+			],
 			"size": [
 				"L"
 			],
@@ -55315,11 +55514,15 @@
 			"basicRules2024": true,
 			"referenceSources": [
 				"ABH",
+				"DDE",
 				"DrDe",
 				"DrDe-BD",
 				"DrDe-BtS",
 				"EFA",
-				"FRAiF"
+				"FRAiF",
+				"RWG",
+				"SoS",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -55411,12 +55614,14 @@
 			"basicRules2024": true,
 			"referenceSources": [
 				"ABH",
+				"DDE",
 				"DrDe",
 				"DrDe-TFV",
 				"EFA",
 				"FRAiF",
 				"NF",
 				"RHW",
+				"RWG",
 				"ScoEE"
 			],
 			"size": [
@@ -55528,7 +55733,8 @@
 				"FRAiF",
 				"FRHoF",
 				"LFL",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"H"
@@ -56229,7 +56435,8 @@
 			"basicRules2024": true,
 			"referenceSources": [
 				"FRAiF",
-				"RHW"
+				"RHW",
+				"SoS"
 			],
 			"size": [
 				"H"
@@ -57134,7 +57341,8 @@
 			"basicRules2024": true,
 			"referenceSources": [
 				"EFA",
-				"RHW"
+				"RHW",
+				"SoS"
 			],
 			"size": [
 				"S",
@@ -57272,6 +57480,7 @@
 			"referenceSources": [
 				"ABH",
 				"FRAiF",
+				"ICC",
 				"RHW"
 			],
 			"size": [
@@ -57409,6 +57618,7 @@
 				"ABH",
 				"AUD",
 				"FRAiF",
+				"ICC",
 				"RHW"
 			],
 			"size": [
@@ -57581,6 +57791,7 @@
 			"page": 318,
 			"referenceSources": [
 				"AUD",
+				"ICC",
 				"RHW"
 			],
 			"size": [
@@ -57923,7 +58134,8 @@
 				"DrDe",
 				"DrDe-DaS",
 				"FRAiF",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -58115,7 +58327,8 @@
 				"DrDe",
 				"DrDe-BtS",
 				"FRAiF",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"L"
@@ -58230,7 +58443,8 @@
 			"srd52": true,
 			"basicRules2024": true,
 			"referenceSources": [
-				"FRAiF"
+				"FRAiF",
+				"RWG"
 			],
 			"size": [
 				"L"
@@ -58460,7 +58674,8 @@
 			],
 			"referenceSources": [
 				"FRAiF",
-				"UtHftLH"
+				"UtHftLH",
+				"WoW"
 			],
 			"size": [
 				"L"
@@ -58523,6 +58738,9 @@
 			"source": "XMM",
 			"page": 282,
 			"srd52": true,
+			"referenceSources": [
+				"WoW"
+			],
 			"size": [
 				"L"
 			],
@@ -58603,7 +58821,9 @@
 				"AUD",
 				"EFA",
 				"FRAiF",
-				"RHW"
+				"ICC",
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -58745,7 +58965,8 @@
 			"referenceSources": [
 				"FRAiF",
 				"FRHoF",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -58833,7 +59054,8 @@
 				"DrDe-ACfaS",
 				"FFotR",
 				"FRAiF",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -58942,7 +59164,8 @@
 				"DrDe",
 				"DrDe-FWtVC",
 				"FRAiF",
-				"FRHoF"
+				"FRHoF",
+				"WoW"
 			],
 			"size": [
 				"L"
@@ -59832,7 +60055,8 @@
 			"basicRules2024": true,
 			"referenceSources": [
 				"FRAiF",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -59982,6 +60206,9 @@
 			"page": 328,
 			"srd52": true,
 			"basicRules2024": true,
+			"referenceSources": [
+				"ICC"
+			],
 			"size": [
 				"M"
 			],
@@ -60108,8 +60335,11 @@
 			"srd52": true,
 			"basicRules2024": true,
 			"referenceSources": [
+				"DDE",
 				"FRAiF",
-				"RHW"
+				"RHW",
+				"SoS",
+				"WoW"
 			],
 			"size": [
 				"M"
@@ -60624,7 +60854,8 @@
 			"referenceSources": [
 				"FRAiF",
 				"FRHoF",
-				"RHW"
+				"RHW",
+				"SoS"
 			],
 			"size": [
 				"M"
@@ -60796,7 +61027,8 @@
 				"FRAiF",
 				"FRHoF",
 				"HBTD",
-				"RHW"
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"S",
@@ -61020,6 +61252,9 @@
 			"page": 338,
 			"srd52": true,
 			"basicRules2024": true,
+			"referenceSources": [
+				"RWG"
+			],
 			"size": [
 				"M"
 			],
@@ -63722,7 +63957,9 @@
 				"FRAiF",
 				"HBTD",
 				"HotB",
-				"RHW"
+				"ICC",
+				"RHW",
+				"WoW"
 			],
 			"size": [
 				"M"

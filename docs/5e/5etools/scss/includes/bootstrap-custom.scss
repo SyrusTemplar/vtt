@@ -1,5 +1,5 @@
 @use "../vars/vars";
-@use "../vars/vars-night";
+@use "../vars/vars--night";
 
 @layer vetools {
 	:root {
@@ -41,7 +41,7 @@
 
 	/* Base elements */
 	body {
-		min-height: 100vh;
+		min-height: 100dvh;
 		position: relative;
 		overflow-x: hidden;
 
@@ -84,6 +84,11 @@
 
 	hr {
 		flex-shrink: 0;
+	}
+
+	kbd {
+		border: 1px solid #8882;
+		font-style: initial;
 	}
 
 	/* *** */
@@ -164,7 +169,7 @@
 	.ve-dropdown-menu--side {
 		top: -10px;
 		left: 100%;
-		max-height: calc(100vh - 190px);
+		max-height: calc(100dvh - 190px);
 		overflow-y: auto;
 	}
 
@@ -355,7 +360,7 @@
 		> button,
 		> a.ve-btn {
 			&:last-child {
-				border-right-color: vars-night.$rgb-border-grey--night;
+				border-right-color: vars--night.$rgb-border-grey--night;
 			}
 		}
 	}
